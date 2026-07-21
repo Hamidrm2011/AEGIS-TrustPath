@@ -1,0 +1,1439 @@
+event_id,user_id,actual_risk_label,risk_probability,human_risk_score,risk_level,recommended_action,human_review_required,review_priority
+e_00004,u_0695,1,0.581269127976972,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00005,u_1442,1,0.4495683704300319,45,low,Monitor or auto-close according to policy.,False,routine
+e_00007,u_0614,0,0.770090683965849,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00009,u_1176,0,0.43633279621811594,44,low,Monitor or auto-close according to policy.,False,routine
+e_00012,u_0632,1,0.7122797088402947,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00024,u_1184,1,0.848605389240835,85,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00033,u_0430,0,0.541627607479733,54,medium,Request additional verification before proceeding.,False,standard
+e_00037,u_0366,1,0.8273855983014224,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00039,u_0917,0,0.6152170308354433,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00041,u_0501,1,0.614735847461385,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00054,u_0935,1,0.4520013963955853,45,low,Monitor or auto-close according to policy.,False,routine
+e_00055,u_0311,1,0.5770790271892656,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00057,u_0209,0,0.7382793484175068,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00065,u_0988,0,0.7638419585003781,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00069,u_1110,1,0.6569279340715095,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00071,u_1134,0,0.6367063159277115,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00074,u_0614,0,0.5114489744791959,51,medium,Request additional verification before proceeding.,False,standard
+e_00082,u_0142,1,0.6159105149266085,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00086,u_0049,0,0.8840570077597217,88,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00101,u_1246,1,0.36917256222749695,37,low,Monitor or auto-close according to policy.,False,routine
+e_00108,u_0169,1,0.5211231249613751,52,medium,Request additional verification before proceeding.,False,standard
+e_00110,u_0933,1,0.8973132872777582,90,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00117,u_0057,1,0.680056797769449,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00121,u_0079,1,0.43987445289239424,44,low,Monitor or auto-close according to policy.,False,routine
+e_00124,u_0614,0,0.4798668737248332,48,low,Monitor or auto-close according to policy.,False,routine
+e_00127,u_0169,1,0.6471921064166027,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00133,u_1020,0,0.38053981154404115,38,low,Monitor or auto-close according to policy.,False,routine
+e_00137,u_0568,1,0.8208935585503471,82,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00151,u_1305,0,0.6176427233199397,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00152,u_0440,1,0.868615358084526,87,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00158,u_0916,1,0.7510918782483452,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00193,u_0719,0,0.7573575729787585,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00204,u_0942,0,0.6380593153682858,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00205,u_1222,0,0.6381372976217251,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00209,u_1147,1,0.7615154491250504,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00216,u_0910,1,0.6263045079958991,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00240,u_0452,1,0.6436443503586391,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00256,u_0536,0,0.7019334480103193,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00257,u_0171,1,0.735097201613955,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00261,u_1375,1,0.8930371603087477,89,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00262,u_0644,1,0.6643447307309739,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00266,u_1229,1,0.3560290751128338,36,low,Monitor or auto-close according to policy.,False,routine
+e_00270,u_0991,0,0.7294800634155968,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00282,u_0844,1,0.8427196947480831,84,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00283,u_0383,1,0.7116738283495667,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00284,u_1075,1,0.6721388617744553,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00285,u_0809,1,0.5089352876085381,51,medium,Request additional verification before proceeding.,False,standard
+e_00293,u_1176,0,0.5455561964818819,55,medium,Request additional verification before proceeding.,False,standard
+e_00303,u_0424,0,0.4379223110313431,44,low,Monitor or auto-close according to policy.,False,routine
+e_00313,u_0924,1,0.6712469489837812,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00316,u_1087,0,0.3256661590504542,33,low,Monitor or auto-close according to policy.,False,routine
+e_00326,u_0108,1,0.4687057614194835,47,low,Monitor or auto-close according to policy.,False,routine
+e_00332,u_0345,1,0.5321193012114727,53,medium,Request additional verification before proceeding.,False,standard
+e_00333,u_0825,1,0.7007130938161201,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00350,u_0060,0,0.3514077206971183,35,low,Monitor or auto-close according to policy.,False,routine
+e_00355,u_0487,0,0.5455812764042614,55,medium,Request additional verification before proceeding.,False,standard
+e_00370,u_1438,0,0.484140732142869,48,low,Monitor or auto-close according to policy.,False,routine
+e_00375,u_1470,1,0.4137103826105292,41,low,Monitor or auto-close according to policy.,False,routine
+e_00383,u_0621,1,0.6181652148305238,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00400,u_0757,1,0.5393853241879671,54,medium,Request additional verification before proceeding.,False,standard
+e_00410,u_0352,0,0.6178510093260385,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00419,u_1276,1,0.7375932326976177,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00424,u_1462,0,0.46006867484905195,46,low,Monitor or auto-close according to policy.,False,routine
+e_00426,u_1487,1,0.7600818399551758,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00430,u_1221,1,0.5914094732025563,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00434,u_0351,1,0.5047452585368328,50,medium,Request additional verification before proceeding.,False,standard
+e_00446,u_0487,1,0.707725126855554,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00449,u_1447,1,0.2833519021853641,28,low,Monitor or auto-close according to policy.,False,routine
+e_00459,u_0964,1,0.797955991840684,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00460,u_0110,1,0.5646633762712855,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00464,u_1035,1,0.7244865731635299,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00467,u_0060,0,0.5970697263342989,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00468,u_1170,1,0.6804736409978108,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00477,u_0916,1,0.6938942606228219,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00480,u_0679,1,0.7469712513583414,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00487,u_1438,0,0.6108600125085549,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00491,u_0919,1,0.792578498291027,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00517,u_0171,0,0.4177790346631452,42,low,Monitor or auto-close according to policy.,False,routine
+e_00519,u_1116,0,0.7812608788909531,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00541,u_0964,0,0.5216437348078657,52,medium,Request additional verification before proceeding.,False,standard
+e_00558,u_0825,0,0.5830292333189733,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00566,u_1169,0,0.5841281879103091,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00569,u_0142,1,0.38680194924146544,39,low,Monitor or auto-close according to policy.,False,routine
+e_00576,u_0347,1,0.7176967503557923,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00578,u_0260,0,0.3828905623334367,38,low,Monitor or auto-close according to policy.,False,routine
+e_00579,u_1076,0,0.6435188318646686,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00580,u_0440,0,0.5471109232042207,55,medium,Request additional verification before proceeding.,False,standard
+e_00584,u_0310,0,0.7126396625946465,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00585,u_1067,1,0.7931259753391382,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00602,u_0577,1,0.6603870564466903,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00603,u_1375,0,0.7178117436469164,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00611,u_1028,1,0.759155378158751,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00615,u_1499,1,0.5297542205583075,53,medium,Request additional verification before proceeding.,False,standard
+e_00616,u_0124,0,0.6771012260285787,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00618,u_0495,1,0.6115508124410622,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00650,u_1076,1,0.5058197484258078,51,medium,Request additional verification before proceeding.,False,standard
+e_00654,u_0611,1,0.7690534487070227,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00659,u_0199,0,0.6070003839012966,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00661,u_0197,0,0.4176979311180499,42,low,Monitor or auto-close according to policy.,False,routine
+e_00671,u_1134,1,0.5296244791853301,53,medium,Request additional verification before proceeding.,False,standard
+e_00685,u_1445,1,0.922723471132698,92,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00687,u_1136,0,0.378881068993458,38,low,Monitor or auto-close according to policy.,False,routine
+e_00695,u_1203,1,0.7122215924771194,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00697,u_0951,1,0.6122553730176673,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00712,u_0480,0,0.4341063765186691,43,low,Monitor or auto-close according to policy.,False,routine
+e_00714,u_0935,0,0.5550005721159152,56,medium,Request additional verification before proceeding.,False,standard
+e_00718,u_1068,1,0.6037393267987736,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00729,u_1184,0,0.4667880335769545,47,low,Monitor or auto-close according to policy.,False,routine
+e_00736,u_1282,0,0.6386109127956214,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00740,u_1370,1,0.5983384796927722,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00746,u_1170,1,0.604167398127315,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00747,u_0942,1,0.49238271528762456,49,low,Monitor or auto-close according to policy.,False,routine
+e_00762,u_0970,1,0.6327618568566746,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00776,u_1385,0,0.6323892996172173,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00786,u_0842,1,0.8667500882351574,87,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00796,u_0715,1,0.6357890055358316,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00797,u_1108,0,0.3294858442586652,33,low,Monitor or auto-close according to policy.,False,routine
+e_00804,u_0290,1,0.7018626779203286,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00805,u_1402,1,0.6982524159548018,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00807,u_0967,0,0.5747730480969448,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00810,u_1282,1,0.46541901098439664,47,low,Monitor or auto-close according to policy.,False,routine
+e_00812,u_0260,1,0.3495145913606407,35,low,Monitor or auto-close according to policy.,False,routine
+e_00814,u_1402,0,0.49702043220454506,50,low,Monitor or auto-close according to policy.,False,routine
+e_00817,u_1035,1,0.4974646142562063,50,low,Monitor or auto-close according to policy.,False,routine
+e_00818,u_0988,0,0.5703005720376872,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00825,u_1265,1,0.7157247559962917,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00830,u_0553,1,0.461310139199493,46,low,Monitor or auto-close according to policy.,False,routine
+e_00831,u_0766,1,0.5227400751691482,52,medium,Request additional verification before proceeding.,False,standard
+e_00835,u_0267,1,0.6749030874407999,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00837,u_1465,1,0.7412915376773306,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00857,u_1265,0,0.6264706405716849,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00873,u_0758,1,0.5895502882806362,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00879,u_0842,0,0.43409044867576857,43,low,Monitor or auto-close according to policy.,False,routine
+e_00884,u_1206,1,0.42108385029038203,42,low,Monitor or auto-close according to policy.,False,routine
+e_00886,u_1222,1,0.6570375718164254,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00890,u_0060,0,0.4798414970498457,48,low,Monitor or auto-close according to policy.,False,routine
+e_00895,u_0347,1,0.5720049727505568,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00902,u_0430,0,0.6205132749830278,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00928,u_0495,0,0.8328674970419357,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00931,u_0901,0,0.6363324367777837,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00958,u_1203,1,0.47082599910429923,47,low,Monitor or auto-close according to policy.,False,routine
+e_00976,u_1395,1,0.5868525402259206,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00979,u_0621,1,0.4269080148038968,43,low,Monitor or auto-close according to policy.,False,routine
+e_00990,u_1170,1,0.7513079433647573,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_00993,u_0611,0,0.36818944234047224,37,low,Monitor or auto-close according to policy.,False,routine
+e_00998,u_0782,0,0.521781729554557,52,medium,Request additional verification before proceeding.,False,standard
+e_01019,u_0378,1,0.7146383438443499,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01023,u_0340,1,0.6794554843666002,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01032,u_1177,1,0.5520547166898282,55,medium,Request additional verification before proceeding.,False,standard
+e_01034,u_0951,0,0.5856592620233841,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01048,u_0290,0,0.6048605670847577,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01055,u_1445,0,0.4461202538469125,45,low,Monitor or auto-close according to policy.,False,routine
+e_01061,u_0200,1,0.6465641484445647,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01066,u_0049,0,0.31917870980528623,32,low,Monitor or auto-close according to policy.,False,routine
+e_01078,u_1455,0,0.9361215954695973,94,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01086,u_1134,0,0.6752932494607666,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01092,u_1385,0,0.7689442896444499,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01093,u_1135,1,0.6827137685671838,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01098,u_0589,0,0.6823067617594272,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01101,u_0621,0,0.8093824547726246,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01123,u_1110,1,0.6147813841746029,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01127,u_1400,0,0.779956395691818,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01128,u_0176,1,0.6583054588598456,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01130,u_0180,0,0.6822973418825884,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01147,u_0701,0,0.36770854671876135,37,low,Monitor or auto-close according to policy.,False,routine
+e_01148,u_1222,0,0.46612938812913823,47,low,Monitor or auto-close according to policy.,False,routine
+e_01159,u_0960,0,0.5794839387621616,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01179,u_1136,1,0.4988542738344064,50,low,Monitor or auto-close according to policy.,False,routine
+e_01187,u_0267,1,0.569604995554174,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01192,u_0430,1,0.6434200068044359,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01196,u_0702,1,0.7708816490220043,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01205,u_1043,0,0.44723582184642396,45,low,Monitor or auto-close according to policy.,False,routine
+e_01206,u_0644,0,0.6870459824592486,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01219,u_0814,1,0.7225325004113664,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01221,u_1466,0,0.4679021741989531,47,low,Monitor or auto-close according to policy.,False,routine
+e_01225,u_0766,0,0.606940297933806,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01237,u_0087,1,0.43390887170308207,43,low,Monitor or auto-close according to policy.,False,routine
+e_01241,u_0782,0,0.8032571227864864,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01250,u_0417,0,0.7595983348785457,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01254,u_0713,0,0.6107153309978981,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01261,u_0383,1,0.785987082150764,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01264,u_0310,1,0.5830414193610257,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01270,u_0362,1,0.8179254795806681,82,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01272,u_0267,1,0.5147579866874864,51,medium,Request additional verification before proceeding.,False,standard
+e_01273,u_0440,0,0.6776188167929067,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01278,u_0901,0,0.6075193891123186,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01279,u_0597,0,0.5607722146659432,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01286,u_1075,0,0.5223009265733519,52,medium,Request additional verification before proceeding.,False,standard
+e_01288,u_1447,1,0.6864670132641386,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01298,u_0968,1,0.8439562594914625,84,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01301,u_0310,0,0.29723466439525836,30,low,Monitor or auto-close according to policy.,False,routine
+e_01304,u_1445,1,0.9821576286141261,98,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01308,u_0169,1,0.7107992236708842,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01315,u_0632,1,0.6484107475497658,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01321,u_0536,1,0.47755793365627913,48,low,Monitor or auto-close according to policy.,False,routine
+e_01322,u_1130,0,0.5121383236472147,51,medium,Request additional verification before proceeding.,False,standard
+e_01323,u_1068,1,0.6354370481516192,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01324,u_1020,0,0.45292130077747567,45,low,Monitor or auto-close according to policy.,False,routine
+e_01335,u_0969,1,0.639644433869519,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01336,u_1203,0,0.5044471456219031,50,medium,Request additional verification before proceeding.,False,standard
+e_01338,u_0650,0,0.7143867128939947,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01340,u_0255,1,0.42789103684253443,43,low,Monitor or auto-close according to policy.,False,routine
+e_01341,u_0428,1,0.5991067380358913,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01351,u_1170,1,0.5602456601094978,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01352,u_1282,0,0.6173310440622949,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01353,u_0533,1,0.7059702234855598,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01357,u_1395,0,0.7157067609951888,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01364,u_0463,1,0.7287907081533849,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01367,u_0765,1,0.8827387860811264,88,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01371,u_0059,0,0.6159887409832243,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01375,u_0650,0,0.5836651188747536,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01382,u_0837,0,0.755717110683649,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01388,u_1098,1,0.5468775185025583,55,medium,Request additional verification before proceeding.,False,standard
+e_01390,u_1420,1,0.46487594408639243,46,low,Monitor or auto-close according to policy.,False,routine
+e_01406,u_1028,1,0.5912469061739115,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01421,u_1442,1,0.508335871430907,51,medium,Request additional verification before proceeding.,False,standard
+e_01429,u_0049,1,0.6629555606779314,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01453,u_0176,1,0.8901353467954878,89,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01460,u_0424,1,0.6232990464619604,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01473,u_0553,0,0.5268404770042251,53,medium,Request additional verification before proceeding.,False,standard
+e_01476,u_0825,0,0.5954842418128686,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01482,u_0352,1,0.8097332234251484,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01485,u_1095,1,0.7671973364688639,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01487,u_0583,0,0.5915198117903869,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01489,u_0082,1,0.8474995665159347,85,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01497,u_1133,0,0.2788084364985062,28,low,Monitor or auto-close according to policy.,False,routine
+e_01504,u_1447,0,0.36145041738901257,36,low,Monitor or auto-close according to policy.,False,routine
+e_01509,u_0452,1,0.530005110142901,53,medium,Request additional verification before proceeding.,False,standard
+e_01510,u_0713,1,0.6249052327146265,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01520,u_1035,0,0.6030922689586585,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01526,u_0087,1,0.6213637173923022,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01553,u_1438,1,0.5968899897943762,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01566,u_0533,1,0.5639242976521455,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01588,u_0964,1,0.4984373121838605,50,low,Monitor or auto-close according to policy.,False,routine
+e_01590,u_1274,0,0.7977344827623227,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01597,u_0057,0,0.5107143695844217,51,medium,Request additional verification before proceeding.,False,standard
+e_01610,u_0199,1,0.40801928284254874,41,low,Monitor or auto-close according to policy.,False,routine
+e_01615,u_1385,1,0.427788959630711,43,low,Monitor or auto-close according to policy.,False,routine
+e_01618,u_0059,0,0.5397464422566817,54,medium,Request additional verification before proceeding.,False,standard
+e_01619,u_1203,1,0.5334551901069495,53,medium,Request additional verification before proceeding.,False,standard
+e_01634,u_1035,1,0.30646598061387026,31,low,Monitor or auto-close according to policy.,False,routine
+e_01661,u_0702,0,0.794803240973228,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01665,u_1447,0,0.7878726029560079,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01673,u_0830,1,0.6256864328777808,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01687,u_0919,1,0.7169746871232128,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01694,u_0968,1,0.712442055676959,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01696,u_1176,1,0.6172614346330024,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01722,u_0837,1,0.5481995437328787,55,medium,Request additional verification before proceeding.,False,standard
+e_01725,u_0124,0,0.6326539276074495,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01730,u_0049,1,0.7886190357349332,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01741,u_0366,0,0.5385404389927068,54,medium,Request additional verification before proceeding.,False,standard
+e_01756,u_0440,0,0.53256672661842,53,medium,Request additional verification before proceeding.,False,standard
+e_01766,u_1465,0,0.6679989574660572,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01772,u_1067,0,0.5006953301989091,50,medium,Request additional verification before proceeding.,False,standard
+e_01781,u_0597,0,0.6913271411163056,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01783,u_0383,0,0.5966109869616,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01785,u_0960,0,0.5052819061607401,51,medium,Request additional verification before proceeding.,False,standard
+e_01793,u_0533,0,0.4395413357004838,44,low,Monitor or auto-close according to policy.,False,routine
+e_01794,u_0621,1,0.5958212843614864,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01797,u_1221,1,0.678303708544206,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01820,u_0364,1,0.7982018349047151,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01824,u_0946,1,0.7827739020544836,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01827,u_0059,1,0.7479546358004089,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01843,u_0786,1,0.49024877944566103,49,low,Monitor or auto-close according to policy.,False,routine
+e_01844,u_0535,1,0.5178157445236758,52,medium,Request additional verification before proceeding.,False,standard
+e_01847,u_0440,0,0.5619356919457653,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01850,u_0715,1,0.5114461254305911,51,medium,Request additional verification before proceeding.,False,standard
+e_01854,u_1267,0,0.4206034008547014,42,low,Monitor or auto-close according to policy.,False,routine
+e_01856,u_1035,1,0.7021276130721833,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01862,u_1370,1,0.5010187491593506,50,medium,Request additional verification before proceeding.,False,standard
+e_01866,u_0060,0,0.6695132405064645,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01869,u_0589,1,0.56750155715157,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01870,u_1438,0,0.37611398804136487,38,low,Monitor or auto-close according to policy.,False,routine
+e_01877,u_0597,1,0.4212092927173518,42,low,Monitor or auto-close according to policy.,False,routine
+e_01885,u_1108,1,0.802734405153938,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01886,u_1401,0,0.6241198150914317,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01892,u_0814,1,0.5904620522339442,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01895,u_0755,0,0.6683959853202259,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01901,u_1402,1,0.6936412772875559,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01911,u_0311,0,0.4296762757866105,43,low,Monitor or auto-close according to policy.,False,routine
+e_01915,u_0427,0,0.5062491583732065,51,medium,Request additional verification before proceeding.,False,standard
+e_01921,u_0238,1,0.47081566522647433,47,low,Monitor or auto-close according to policy.,False,routine
+e_01922,u_0814,0,0.3801231369558545,38,low,Monitor or auto-close according to policy.,False,routine
+e_01924,u_1045,0,0.6262724901080997,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01930,u_1098,1,0.4834064975617131,48,low,Monitor or auto-close according to policy.,False,routine
+e_01933,u_1038,0,0.490801593049964,49,low,Monitor or auto-close according to policy.,False,routine
+e_01935,u_0789,1,0.7722014054101044,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01937,u_0946,0,0.5969986248028234,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01946,u_0079,0,0.622917664122895,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01954,u_1222,1,0.7237666740643613,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01962,u_1075,0,0.4463815609983057,45,low,Monitor or auto-close according to policy.,False,routine
+e_01963,u_0463,0,0.712755593409133,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_01965,u_0946,1,0.5260791706398559,53,medium,Request additional verification before proceeding.,False,standard
+e_01966,u_0364,0,0.5309070987705096,53,medium,Request additional verification before proceeding.,False,standard
+e_02002,u_1282,0,0.3547983467384102,35,low,Monitor or auto-close according to policy.,False,routine
+e_02020,u_0789,1,0.7812622595455085,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02035,u_0495,1,0.7771976364490604,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02047,u_0695,1,0.7329225782742199,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02049,u_1177,0,0.4970120847863347,50,low,Monitor or auto-close according to policy.,False,routine
+e_02052,u_0969,1,0.5418806458358345,54,medium,Request additional verification before proceeding.,False,standard
+e_02064,u_0176,0,0.6613468643086072,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02067,u_0535,1,0.6510275022643436,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02083,u_1246,1,0.6207145101499573,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02088,u_0176,0,0.6470564545103393,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02100,u_1203,1,0.8623779055846497,86,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02108,u_0904,0,0.8652863500510108,87,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02114,u_0267,0,0.730471553504438,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02115,u_0837,0,0.6232071571539843,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02131,u_0347,1,0.5988360780032094,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02132,u_0244,0,0.6633034166664461,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02133,u_0487,1,0.6473792847957399,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02134,u_1172,1,0.7866852988211842,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02141,u_0180,0,0.7543063369956626,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02143,u_0414,1,0.577592865644498,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02149,u_1162,1,0.6268777886049386,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02150,u_1134,1,0.4914972516895321,49,low,Monitor or auto-close according to policy.,False,routine
+e_02168,u_0757,1,0.8108827601119419,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02170,u_1285,1,0.49069715731947655,49,low,Monitor or auto-close according to policy.,False,routine
+e_02174,u_0899,1,0.6432901030138616,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02184,u_0124,1,0.462285143956739,46,low,Monitor or auto-close according to policy.,False,routine
+e_02214,u_0988,1,0.5725678186999433,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02216,u_0345,0,0.6941396984345221,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02222,u_0632,1,0.33333609411761694,33,low,Monitor or auto-close according to policy.,False,routine
+e_02223,u_0533,0,0.5994549001794105,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02226,u_1190,1,0.6996080483061192,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02229,u_0539,1,0.5405997564601988,54,medium,Request additional verification before proceeding.,False,standard
+e_02234,u_1447,0,0.7074168856842459,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02240,u_0951,1,0.414505231515324,41,low,Monitor or auto-close according to policy.,False,routine
+e_02241,u_0803,0,0.4560271439220452,46,low,Monitor or auto-close according to policy.,False,routine
+e_02251,u_0495,0,0.6878702991833462,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02255,u_0621,1,0.8434644639790403,84,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02257,u_1274,1,0.46074674970107327,46,low,Monitor or auto-close according to policy.,False,routine
+e_02258,u_1218,1,0.8354296317731531,84,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02266,u_0454,0,0.5067025854973477,51,medium,Request additional verification before proceeding.,False,standard
+e_02267,u_1400,1,0.6605830006073056,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02268,u_1081,1,0.45766753742301436,46,low,Monitor or auto-close according to policy.,False,routine
+e_02277,u_1222,1,0.3901108908135918,39,low,Monitor or auto-close according to policy.,False,routine
+e_02295,u_1438,1,0.5477262155003244,55,medium,Request additional verification before proceeding.,False,standard
+e_02299,u_0364,1,0.5391554267207653,54,medium,Request additional verification before proceeding.,False,standard
+e_02303,u_0630,1,0.6762365141956952,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02307,u_0901,1,0.8583241398099255,86,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02308,u_0378,0,0.4428503499969001,44,low,Monitor or auto-close according to policy.,False,routine
+e_02311,u_0528,0,0.4816015059517536,48,low,Monitor or auto-close according to policy.,False,routine
+e_02319,u_1135,1,0.37431271968456586,37,low,Monitor or auto-close according to policy.,False,routine
+e_02328,u_0814,1,0.5096185494951616,51,medium,Request additional verification before proceeding.,False,standard
+e_02330,u_1401,0,0.33860399205743363,34,low,Monitor or auto-close according to policy.,False,routine
+e_02334,u_1285,0,0.5099022613320134,51,medium,Request additional verification before proceeding.,False,standard
+e_02335,u_0719,0,0.7175348648039712,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02340,u_0364,0,0.5721841125116973,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02349,u_0142,1,0.5529914229745134,55,medium,Request additional verification before proceeding.,False,standard
+e_02351,u_0193,1,0.5536446463567304,55,medium,Request additional verification before proceeding.,False,standard
+e_02353,u_0454,0,0.6216630953545651,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02391,u_0553,1,0.6240981084404137,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02400,u_1442,1,0.433126954328632,43,low,Monitor or auto-close according to policy.,False,routine
+e_02402,u_0142,1,0.7769593382033891,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02406,u_0347,1,0.7078799049405158,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02417,u_1045,0,0.8143502216235694,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02441,u_0427,1,0.5718089943824497,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02445,u_0988,1,0.8266913907489256,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02467,u_1134,0,0.49854686911871054,50,low,Monitor or auto-close according to policy.,False,routine
+e_02473,u_1274,1,0.7676930161736758,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02477,u_0840,0,0.5000158838495263,50,medium,Request additional verification before proceeding.,False,standard
+e_02480,u_0307,1,0.6311629025162836,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02483,u_1151,1,0.40714670497631006,41,low,Monitor or auto-close according to policy.,False,routine
+e_02485,u_1162,0,0.6500085560824314,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02486,u_1184,1,0.6524864083783675,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02495,u_0079,1,0.7405233482184689,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02501,u_0679,1,0.8103590576499773,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02504,u_0679,1,0.4219345128642717,42,low,Monitor or auto-close according to policy.,False,routine
+e_02507,u_0620,1,0.5860990535814966,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02516,u_1130,0,0.7287669824841251,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02529,u_0830,1,0.7562795769328202,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02531,u_0967,1,0.674146236560442,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02540,u_0630,1,0.5850602578463453,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02553,u_1075,1,0.7716413973143174,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02554,u_0650,0,0.5145287365289626,51,medium,Request additional verification before proceeding.,False,standard
+e_02556,u_0366,0,0.7681841055278426,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02564,u_0652,0,0.3741044387107523,37,low,Monitor or auto-close according to policy.,False,routine
+e_02571,u_1216,1,0.7042700411479726,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02572,u_0813,0,0.525185798597493,53,medium,Request additional verification before proceeding.,False,standard
+e_02579,u_0211,0,0.6113615963724754,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02581,u_0910,0,0.5843603188734979,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02591,u_1470,1,0.7579500390483026,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02592,u_0814,1,0.6747841003546765,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02596,u_1218,0,0.7962738193618445,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02601,u_0290,0,0.655868828215496,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02604,u_1221,1,0.7045365801821555,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02628,u_0924,0,0.6860211551858522,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02629,u_1086,1,0.28769275626013224,29,low,Monitor or auto-close according to policy.,False,routine
+e_02631,u_0799,1,0.8726764910835804,87,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02657,u_1178,1,0.7910887683573358,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02671,u_1135,1,0.30399411265058746,30,low,Monitor or auto-close according to policy.,False,routine
+e_02672,u_0351,0,0.3789522032456395,38,low,Monitor or auto-close according to policy.,False,routine
+e_02677,u_0416,1,0.44320748374804997,44,low,Monitor or auto-close according to policy.,False,routine
+e_02683,u_1249,1,0.7281479112989966,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02688,u_0416,1,0.8023442448895557,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02708,u_0924,0,0.6238918929476307,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02716,u_0290,1,0.7135527010644827,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02719,u_1231,0,0.4680991800507703,47,low,Monitor or auto-close according to policy.,False,routine
+e_02725,u_0933,0,0.6756814159914065,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02726,u_0204,1,0.5156787404583435,52,medium,Request additional verification before proceeding.,False,standard
+e_02736,u_1093,0,0.4830573914122566,48,low,Monitor or auto-close according to policy.,False,routine
+e_02743,u_1045,1,0.8844543947171404,88,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02776,u_1095,1,0.8486738499203745,85,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02780,u_0429,0,0.5488243419328154,55,medium,Request additional verification before proceeding.,False,standard
+e_02788,u_0899,1,0.6607519597829418,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02792,u_1400,0,0.5039083002866487,50,medium,Request additional verification before proceeding.,False,standard
+e_02796,u_0621,1,0.8855617239028414,89,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02798,u_0323,0,0.36461465173064866,36,low,Monitor or auto-close according to policy.,False,routine
+e_02809,u_1442,1,0.41948854395266283,42,low,Monitor or auto-close according to policy.,False,routine
+e_02811,u_1038,0,0.6083137739120781,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02812,u_0917,1,0.6543008352600014,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02826,u_0946,0,0.4555378698121703,46,low,Monitor or auto-close according to policy.,False,routine
+e_02828,u_0568,1,0.6709635357189427,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02833,u_0942,1,0.435606898653833,44,low,Monitor or auto-close according to policy.,False,routine
+e_02853,u_0632,0,0.4737777423429883,47,low,Monitor or auto-close according to policy.,False,routine
+e_02862,u_0487,1,0.8297085111212807,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02868,u_1276,1,0.43612368878910507,44,low,Monitor or auto-close according to policy.,False,routine
+e_02872,u_1420,1,0.5964591600551533,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02875,u_0204,1,0.5988119194434438,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02882,u_1206,1,0.5817881080397164,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02883,u_0454,1,0.7016469590868047,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02892,u_0960,1,0.8556974451241385,86,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02895,u_0917,1,0.6499580971027834,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02901,u_1216,1,0.5929958584345011,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02905,u_0803,0,0.56846585150973,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02916,u_0946,1,0.6806706338912066,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02918,u_0311,1,0.6048240449178637,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02919,u_0060,1,0.48519981500700643,49,low,Monitor or auto-close according to policy.,False,routine
+e_02920,u_0637,1,0.9653628916737259,97,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02933,u_0536,1,0.817369730069954,82,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02935,u_1190,0,0.6801331700183026,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02936,u_1190,1,0.4175903670995993,42,low,Monitor or auto-close according to policy.,False,routine
+e_02961,u_0701,0,0.5005849644853809,50,medium,Request additional verification before proceeding.,False,standard
+e_02963,u_0082,0,0.4610989036236649,46,low,Monitor or auto-close according to policy.,False,routine
+e_02967,u_1130,0,0.6634525029102346,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02973,u_1447,1,0.7812250411784694,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_02976,u_1076,1,0.5274161776877118,53,medium,Request additional verification before proceeding.,False,standard
+e_02982,u_1130,1,0.5517080730500186,55,medium,Request additional verification before proceeding.,False,standard
+e_02989,u_0960,1,0.8149043753148579,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03002,u_0355,1,0.6921277906459133,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03003,u_1300,0,0.2882887768421782,29,low,Monitor or auto-close according to policy.,False,routine
+e_03008,u_0366,1,0.565833804203041,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03012,u_1028,1,0.7401023050574863,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03015,u_0238,1,0.7820213965465211,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03019,u_1276,1,0.5660573687101109,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03021,u_0129,1,0.638349598894629,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03026,u_0933,0,0.411244894327529,41,low,Monitor or auto-close according to policy.,False,routine
+e_03028,u_1466,0,0.7716260634893787,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03031,u_0814,0,0.6219428802597474,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03033,u_1206,0,0.5564691630647213,56,medium,Request additional verification before proceeding.,False,standard
+e_03043,u_1136,0,0.4987491392723654,50,low,Monitor or auto-close according to policy.,False,routine
+e_03045,u_1465,0,0.7774832540010018,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03047,u_0968,1,0.34811676291726085,35,low,Monitor or auto-close according to policy.,False,routine
+e_03063,u_0715,0,0.6726456620852977,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03071,u_1282,1,0.5675099222976518,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03082,u_0480,1,0.767937477419037,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03087,u_0713,0,0.7543557946734484,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03088,u_1445,1,0.5801680794426359,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03113,u_0290,0,0.5423380354015865,54,medium,Request additional verification before proceeding.,False,standard
+e_03127,u_0967,1,0.6307523193039155,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03135,u_0290,0,0.7573534269028563,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03153,u_1221,1,0.5875687235005674,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03157,u_0209,1,0.5293456131778288,53,medium,Request additional verification before proceeding.,False,standard
+e_03161,u_0414,0,0.7057359369877396,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03166,u_0364,0,0.7154625604141536,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03167,u_0142,0,0.5975234382168282,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03177,u_0813,1,0.6134699023450526,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03184,u_0988,1,0.5253376404826695,53,medium,Request additional verification before proceeding.,False,standard
+e_03192,u_1385,0,0.5086660137171213,51,medium,Request additional verification before proceeding.,False,standard
+e_03193,u_0309,1,0.8331203737207981,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03198,u_1045,1,0.6248245785276217,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03199,u_1465,1,0.726596826290052,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03210,u_0124,1,0.6303354348166328,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03214,u_1068,1,0.7394160864423875,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03216,u_0352,0,0.5094957036138235,51,medium,Request additional verification before proceeding.,False,standard
+e_03219,u_0110,1,0.5877500287616677,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03221,u_0597,0,0.6205215066662546,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03227,u_0440,1,0.7548644232034782,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03237,u_1076,0,0.31920388242823866,32,low,Monitor or auto-close according to policy.,False,routine
+e_03238,u_1216,1,0.7549589948875213,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03244,u_0352,1,0.8860928795457235,89,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03250,u_0577,1,0.6115042145449581,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03262,u_1367,1,0.6456578346849464,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03270,u_0928,1,0.6831967851396932,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03278,u_1086,1,0.6775548745643807,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03282,u_1367,1,0.6949375387977059,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03300,u_0840,1,0.8143118119871472,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03306,u_1216,0,0.5101143902222461,51,medium,Request additional verification before proceeding.,False,standard
+e_03311,u_0701,1,0.6832483397206174,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03312,u_0568,0,0.3017984236427073,30,low,Monitor or auto-close according to policy.,False,routine
+e_03329,u_0082,1,0.6486073340683814,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03340,u_1081,1,0.7280953070853122,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03341,u_1190,1,0.8246530746991734,82,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03343,u_0911,1,0.6315597248928823,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03359,u_0430,0,0.3944342299168015,39,low,Monitor or auto-close according to policy.,False,routine
+e_03363,u_0424,1,0.690811644062643,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03365,u_0775,1,0.49960199197141847,50,low,Monitor or auto-close according to policy.,False,routine
+e_03373,u_0803,1,0.43509450416710205,44,low,Monitor or auto-close according to policy.,False,routine
+e_03375,u_1236,1,0.46805295091409777,47,low,Monitor or auto-close according to policy.,False,routine
+e_03377,u_1116,1,0.5151151647736443,52,medium,Request additional verification before proceeding.,False,standard
+e_03389,u_0193,0,0.5036922638375125,50,medium,Request additional verification before proceeding.,False,standard
+e_03391,u_0946,1,0.9434074468544194,94,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03397,u_1158,0,0.48588136710906904,49,low,Monitor or auto-close according to policy.,False,routine
+e_03405,u_1086,0,0.7524595431253042,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03411,u_1086,1,0.581137622723296,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03418,u_0452,0,0.5280001426172767,53,medium,Request additional verification before proceeding.,False,standard
+e_03420,u_0352,0,0.7142860659852052,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03425,u_0427,0,0.256513883301943,26,low,Monitor or auto-close according to policy.,False,routine
+e_03430,u_1470,1,0.373679100879681,37,low,Monitor or auto-close according to policy.,False,routine
+e_03446,u_0311,1,0.7080063402676425,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03458,u_0533,1,0.7881106256322351,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03460,u_0621,0,0.43930718236958094,44,low,Monitor or auto-close according to policy.,False,routine
+e_03462,u_0632,0,0.6626703675803233,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03463,u_0830,1,0.5340864092689654,53,medium,Request additional verification before proceeding.,False,standard
+e_03464,u_0352,0,0.7181143520049187,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03465,u_0424,1,0.8278189657472929,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03466,u_0942,1,0.46816901269780686,47,low,Monitor or auto-close according to policy.,False,routine
+e_03473,u_1470,0,0.5983215832893506,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03484,u_0951,1,0.6265467650857774,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03491,u_1420,1,0.5313979335489606,53,medium,Request additional verification before proceeding.,False,standard
+e_03505,u_0238,0,0.3398792988460935,34,low,Monitor or auto-close according to policy.,False,routine
+e_03506,u_1370,0,0.4503499917569354,45,low,Monitor or auto-close according to policy.,False,routine
+e_03508,u_0417,1,0.5464900143195167,55,medium,Request additional verification before proceeding.,False,standard
+e_03514,u_1466,1,0.6914107296877132,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03516,u_0452,0,0.8111449560925297,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03520,u_1375,0,0.4943679815160164,49,low,Monitor or auto-close according to policy.,False,routine
+e_03522,u_0082,0,0.6002355226008479,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03525,u_0416,1,0.4934931860139834,49,low,Monitor or auto-close according to policy.,False,routine
+e_03526,u_0244,1,0.8203858986289916,82,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03532,u_0487,0,0.46344758684667237,46,low,Monitor or auto-close according to policy.,False,routine
+e_03538,u_0969,1,0.6969581700643026,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03541,u_0799,1,0.734748481298695,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03555,u_0049,1,0.7658227798809896,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03575,u_0799,1,0.6816821350348121,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03579,u_0169,1,0.40751589332878785,41,low,Monitor or auto-close according to policy.,False,routine
+e_03585,u_1401,1,0.7447725451121446,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03595,u_0652,0,0.5800117939060735,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03599,u_0911,0,0.47710258736429534,48,low,Monitor or auto-close according to policy.,False,routine
+e_03600,u_0210,1,0.6724700560558278,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03601,u_0928,1,0.38837399664559225,39,low,Monitor or auto-close according to policy.,False,routine
+e_03604,u_1499,1,0.7574487139767269,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03605,u_0924,1,0.602747266328676,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03607,u_0364,1,0.7311856367486227,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03608,u_0899,0,0.811668098562695,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03611,u_0240,0,0.6731485739629612,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03625,u_0244,0,0.609587655041769,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03626,u_0968,0,0.6792405045688127,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03628,u_1190,0,0.528418296464942,53,medium,Request additional verification before proceeding.,False,standard
+e_03632,u_0644,0,0.48729219948599195,49,low,Monitor or auto-close according to policy.,False,routine
+e_03642,u_0899,1,0.6011024472613127,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03653,u_1466,0,0.4871498896474594,49,low,Monitor or auto-close according to policy.,False,routine
+e_03655,u_0032,1,0.3950822799745287,40,low,Monitor or auto-close according to policy.,False,routine
+e_03662,u_1305,1,0.38233917913150456,38,low,Monitor or auto-close according to policy.,False,routine
+e_03672,u_0818,0,0.648124119684915,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03680,u_1395,1,0.44611632499901177,45,low,Monitor or auto-close according to policy.,False,routine
+e_03682,u_0901,0,0.6333860301078368,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03686,u_0362,1,0.7177715914740465,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03687,u_1400,1,0.6270275837645258,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03690,u_0180,0,0.7677740451741142,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03703,u_1442,1,0.6724035648138036,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03709,u_1305,1,0.7962992168762978,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03713,u_0351,1,0.7802425328208016,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03728,u_0535,1,0.5934984334878146,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03729,u_0637,1,0.6741030888223233,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03740,u_1110,1,0.7571379240515312,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03741,u_1285,1,0.41816396520700394,42,low,Monitor or auto-close according to policy.,False,routine
+e_03754,u_1076,0,0.3950682742902534,40,low,Monitor or auto-close according to policy.,False,routine
+e_03763,u_0924,1,0.7810110533615757,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03765,u_1274,0,0.8097147401341969,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03768,u_0713,1,0.39927535625203636,40,low,Monitor or auto-close according to policy.,False,routine
+e_03777,u_0964,0,0.49787056890135667,50,low,Monitor or auto-close according to policy.,False,routine
+e_03778,u_0244,1,0.5715450604833968,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03786,u_1305,1,0.5961872659365095,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03787,u_1400,1,0.6933412457415844,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03799,u_0110,0,0.3113448595407678,31,low,Monitor or auto-close according to policy.,False,routine
+e_03804,u_0933,0,0.23225000825239883,23,low,Monitor or auto-close according to policy.,False,routine
+e_03805,u_0933,1,0.5104016214125672,51,medium,Request additional verification before proceeding.,False,standard
+e_03806,u_0127,0,0.713504835381053,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03807,u_0799,0,0.6415718373202954,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03826,u_1455,0,0.535448757800312,54,medium,Request additional verification before proceeding.,False,standard
+e_03838,u_0110,1,0.7992377716831877,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03840,u_0345,1,0.6814755051470501,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03843,u_1370,1,0.6270159245094326,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03846,u_1442,0,0.5973409865725666,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03849,u_1203,1,0.7174346941012024,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03854,u_1095,0,0.38157983630341935,38,low,Monitor or auto-close according to policy.,False,routine
+e_03857,u_1305,0,0.5969092310835067,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03861,u_1499,1,0.47432100428302904,47,low,Monitor or auto-close according to policy.,False,routine
+e_03864,u_1221,0,0.6293902773623941,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03882,u_1133,1,0.4931022846818358,49,low,Monitor or auto-close according to policy.,False,routine
+e_03894,u_1448,1,0.6447563901503517,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03900,u_1438,0,0.38554142373199624,39,low,Monitor or auto-close according to policy.,False,routine
+e_03903,u_0463,1,0.7463593018826905,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03913,u_0110,0,0.5054224317114956,51,medium,Request additional verification before proceeding.,False,standard
+e_03915,u_0209,1,0.5694869051965724,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03930,u_0378,0,0.6023436711666151,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03937,u_1095,0,0.5446544883077581,54,medium,Request additional verification before proceeding.,False,standard
+e_03944,u_0924,0,0.7588696017797549,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03946,u_0238,1,0.6422593990283869,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03952,u_1086,1,0.7719388740979714,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03962,u_0483,0,0.6053818041724812,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_03970,u_1167,1,0.5366666416750597,54,medium,Request additional verification before proceeding.,False,standard
+e_03972,u_0967,0,0.40447864279435897,40,low,Monitor or auto-close according to policy.,False,routine
+e_03992,u_0583,0,0.45819058145963604,46,low,Monitor or auto-close according to policy.,False,routine
+e_04011,u_0024,1,0.20379825595291265,20,low,Monitor or auto-close according to policy.,False,routine
+e_04015,u_1466,1,0.5473132957861939,55,medium,Request additional verification before proceeding.,False,standard
+e_04016,u_0428,1,0.5980753411032845,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04020,u_0899,1,0.7158625561048034,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04025,u_0568,1,0.7712084151870021,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04031,u_1420,1,0.6634339428110321,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04033,u_0967,1,0.5206913067503536,52,medium,Request additional verification before proceeding.,False,standard
+e_04039,u_0701,0,0.5939330123577266,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04041,u_1130,0,0.5178275431353913,52,medium,Request additional verification before proceeding.,False,standard
+e_04044,u_0916,0,0.7854219517235176,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04049,u_1190,0,0.53279207075747,53,medium,Request additional verification before proceeding.,False,standard
+e_04052,u_0942,0,0.6566798297186159,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04061,u_1172,1,0.7690637562170606,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04072,u_0960,0,0.39962511393024847,40,low,Monitor or auto-close according to policy.,False,routine
+e_04084,u_1401,1,0.6655055055725579,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04086,u_1158,0,0.5016237840979999,50,medium,Request additional verification before proceeding.,False,standard
+e_04098,u_1020,0,0.4519521045108136,45,low,Monitor or auto-close according to policy.,False,routine
+e_04107,u_0414,0,0.58942033875752,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04111,u_1130,0,0.6003110884289088,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04118,u_1095,0,0.42099458757637576,42,low,Monitor or auto-close according to policy.,False,routine
+e_04120,u_1265,0,0.5789800204633977,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04130,u_0799,1,0.7395879674084994,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04132,u_1203,1,0.45478234023054,45,low,Monitor or auto-close according to policy.,False,routine
+e_04141,u_1274,0,0.5195810917805548,52,medium,Request additional verification before proceeding.,False,standard
+e_04150,u_1116,1,0.5027232713454801,50,medium,Request additional verification before proceeding.,False,standard
+e_04156,u_0434,1,0.5171459603398902,52,medium,Request additional verification before proceeding.,False,standard
+e_04161,u_0501,0,0.5040778479251349,50,medium,Request additional verification before proceeding.,False,standard
+e_04165,u_0424,0,0.5337308937199224,53,medium,Request additional verification before proceeding.,False,standard
+e_04170,u_0199,0,0.5790729024354044,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04176,u_0715,0,0.5297383138004386,53,medium,Request additional verification before proceeding.,False,standard
+e_04197,u_0108,1,0.3647996309718942,36,low,Monitor or auto-close according to policy.,False,routine
+e_04203,u_0260,0,0.5611654637556005,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04205,u_0842,1,0.6603494756843966,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04211,u_1038,0,0.7977941058974657,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04224,u_1038,1,0.8316225566170823,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04227,u_0323,1,0.520412046732372,52,medium,Request additional verification before proceeding.,False,standard
+e_04239,u_1438,0,0.561870850702321,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04261,u_1470,1,0.6880360346236039,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04271,u_1236,1,0.697931842399499,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04280,u_0528,1,0.7191268311008808,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04295,u_1081,1,0.5027805916031604,50,medium,Request additional verification before proceeding.,False,standard
+e_04301,u_1231,1,0.5598950572034249,56,medium,Request additional verification before proceeding.,False,standard
+e_04318,u_0536,1,0.32161681759385946,32,low,Monitor or auto-close according to policy.,False,routine
+e_04327,u_1395,1,0.7422929909036368,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04351,u_1455,1,0.6436430217672744,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04379,u_0782,0,0.3452009341557028,35,low,Monitor or auto-close according to policy.,False,routine
+e_04384,u_0611,1,0.681132757399315,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04389,u_1045,0,0.4450000069533579,45,low,Monitor or auto-close according to policy.,False,routine
+e_04399,u_1076,1,0.6330664795850757,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04406,u_0844,1,0.6756715431690458,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04418,u_0789,0,0.550617239239278,55,medium,Request additional verification before proceeding.,False,standard
+e_04424,u_0311,1,0.8638423275012799,86,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04427,u_1320,0,0.3578516483286484,36,low,Monitor or auto-close according to policy.,False,routine
+e_04428,u_0911,1,0.7187633247172704,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04434,u_1276,1,0.7753279936667996,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04444,u_1465,1,0.8296518105242221,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04449,u_0307,0,0.38528928978218496,39,low,Monitor or auto-close according to policy.,False,routine
+e_04452,u_0814,0,0.37877264106373454,38,low,Monitor or auto-close according to policy.,False,routine
+e_04460,u_0577,0,0.5199119419099454,52,medium,Request additional verification before proceeding.,False,standard
+e_04472,u_0323,1,0.4788371687336126,48,low,Monitor or auto-close according to policy.,False,routine
+e_04473,u_1400,0,0.42346131557132466,42,low,Monitor or auto-close according to policy.,False,routine
+e_04487,u_1375,0,0.24638448739029822,25,low,Monitor or auto-close according to policy.,False,routine
+e_04495,u_0351,0,0.6371712534414259,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04517,u_1087,1,0.8651703952374867,87,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04527,u_0533,0,0.5766792572515661,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04528,u_0679,1,0.47342075058710814,47,low,Monitor or auto-close according to policy.,False,routine
+e_04530,u_0763,0,0.36739181565520707,37,low,Monitor or auto-close according to policy.,False,routine
+e_04535,u_0108,0,0.5882018293420265,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04548,u_1093,1,0.4293196821100019,43,low,Monitor or auto-close according to policy.,False,routine
+e_04552,u_1400,1,0.40424980621595236,40,low,Monitor or auto-close according to policy.,False,routine
+e_04557,u_0378,1,0.707742952073792,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04569,u_0632,1,0.7578663196969763,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04585,u_0988,0,0.6735459718372717,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04587,u_0568,0,0.6410159937391218,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04595,u_1385,1,0.6477151634099511,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04599,u_0535,0,0.5406779826683523,54,medium,Request additional verification before proceeding.,False,standard
+e_04609,u_0984,0,0.5309717381574267,53,medium,Request additional verification before proceeding.,False,standard
+e_04617,u_1459,1,0.6197455868363045,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04634,u_1167,0,0.5759537988022163,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04638,u_0204,0,0.6022768296896154,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04644,u_0991,1,0.572547641056187,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04653,u_0108,1,0.8198945315121124,82,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04657,u_0487,1,0.7858322490044527,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04659,u_0924,0,0.6964654160870546,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04667,u_0719,1,0.5763223225049398,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04687,u_1470,0,0.3617741720469826,36,low,Monitor or auto-close according to policy.,False,routine
+e_04690,u_0611,1,0.3352809856996304,34,low,Monitor or auto-close according to policy.,False,routine
+e_04712,u_0200,1,0.4959718798858164,50,low,Monitor or auto-close according to policy.,False,routine
+e_04713,u_1499,1,0.5637255278182456,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04733,u_1110,1,0.7284401955424296,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04734,u_0814,0,0.5540852143972909,55,medium,Request additional verification before proceeding.,False,standard
+e_04740,u_0483,1,0.5066979189131875,51,medium,Request additional verification before proceeding.,False,standard
+e_04743,u_0637,1,0.867007113420507,87,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04745,u_0463,1,0.760534872703697,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04753,u_0199,0,0.49313804870227584,49,low,Monitor or auto-close according to policy.,False,routine
+e_04754,u_0765,0,0.3237846284749211,32,low,Monitor or auto-close according to policy.,False,routine
+e_04780,u_0311,1,0.4513318971816113,45,low,Monitor or auto-close according to policy.,False,routine
+e_04791,u_0427,1,0.5005851467316667,50,medium,Request additional verification before proceeding.,False,standard
+e_04810,u_0364,0,0.6581312330210247,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04816,u_0695,1,0.5777256962645835,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04822,u_1178,1,0.5319251353365548,53,medium,Request additional verification before proceeding.,False,standard
+e_04824,u_1147,0,0.6981306256187935,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04835,u_0911,1,0.7064105985614835,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04838,u_0204,0,0.42607661890874376,43,low,Monitor or auto-close according to policy.,False,routine
+e_04839,u_1028,1,0.5836899458669027,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04846,u_1447,0,0.5475471849479007,55,medium,Request additional verification before proceeding.,False,standard
+e_04848,u_0630,0,0.6773209464125863,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04849,u_0323,1,0.40381394208802474,40,low,Monitor or auto-close according to policy.,False,routine
+e_04851,u_0082,1,0.8269466645784053,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04860,u_0533,1,0.33031620445250726,33,low,Monitor or auto-close according to policy.,False,routine
+e_04873,u_0652,0,0.490919497330123,49,low,Monitor or auto-close according to policy.,False,routine
+e_04887,u_0536,0,0.44893842660058336,45,low,Monitor or auto-close according to policy.,False,routine
+e_04905,u_1176,1,0.8529953229077789,85,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04938,u_0463,1,0.5554689338764172,56,medium,Request additional verification before proceeding.,False,standard
+e_04947,u_1442,0,0.39054317391036913,39,low,Monitor or auto-close according to policy.,False,routine
+e_04948,u_1442,1,0.8477370952078113,85,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04977,u_0901,1,0.6065668989100065,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_04988,u_0758,1,0.5452787838182961,55,medium,Request additional verification before proceeding.,False,standard
+e_05002,u_0347,0,0.6272730314424227,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05011,u_1110,0,0.7981988164666209,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05017,u_0637,0,0.4468174740582439,45,low,Monitor or auto-close according to policy.,False,routine
+e_05025,u_1246,1,0.6043899654469708,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05043,u_0715,1,0.6992921684423388,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05056,u_1190,1,0.5695532868026575,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05065,u_0340,0,0.4781133174990678,48,low,Monitor or auto-close according to policy.,False,routine
+e_05067,u_0347,1,0.7165630212608922,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05074,u_0702,0,0.7378224998032417,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05078,u_0755,0,0.6394206600755923,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05087,u_0232,1,0.5274721397451863,53,medium,Request additional verification before proceeding.,False,standard
+e_05108,u_0434,0,0.48037364733632604,48,low,Monitor or auto-close according to policy.,False,routine
+e_05113,u_1176,0,0.3737663131008206,37,low,Monitor or auto-close according to policy.,False,routine
+e_05118,u_0630,0,0.6167527806724777,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05121,u_0786,0,0.5835585039593524,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05131,u_0110,1,0.4284824051400896,43,low,Monitor or auto-close according to policy.,False,routine
+e_05134,u_1231,1,0.5538604704722382,55,medium,Request additional verification before proceeding.,False,standard
+e_05136,u_0454,1,0.7290212181073047,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05140,u_0087,1,0.36951599810466634,37,low,Monitor or auto-close according to policy.,False,routine
+e_05149,u_0535,1,0.6310001220092911,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05151,u_0799,1,0.57975523789154,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05157,u_1267,1,0.7095276103449184,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05160,u_1375,1,0.5675310518397597,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05174,u_0087,0,0.6288366486030281,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05176,u_0539,1,0.6404772071224144,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05181,u_0110,0,0.6589134168780452,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05199,u_0057,0,0.44458003565594656,44,low,Monitor or auto-close according to policy.,False,routine
+e_05202,u_0789,0,0.3306240891729386,33,low,Monitor or auto-close according to policy.,False,routine
+e_05204,u_0197,1,0.6975925382761963,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05206,u_0701,0,0.541406670274979,54,medium,Request additional verification before proceeding.,False,standard
+e_05214,u_0267,1,0.8064952858446102,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05233,u_0059,1,0.6412531673210655,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05236,u_0715,1,0.8141007521830907,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05241,u_0568,1,0.6498841970969597,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05261,u_1285,0,0.6090452499513008,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05270,u_1133,1,0.4366055397307185,44,low,Monitor or auto-close according to policy.,False,routine
+e_05272,u_1028,1,0.712195875851965,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05276,u_1045,0,0.5849038446017553,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05283,u_0454,1,0.3928111621131422,39,low,Monitor or auto-close according to policy.,False,routine
+e_05289,u_0765,1,0.7469546244692343,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05291,u_0589,1,0.5471154875092408,55,medium,Request additional verification before proceeding.,False,standard
+e_05292,u_1093,0,0.374917977634203,37,low,Monitor or auto-close according to policy.,False,routine
+e_05300,u_0199,0,0.8193346720302981,82,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05304,u_1035,1,0.5735911390292895,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05311,u_0424,0,0.4995409047611831,50,low,Monitor or auto-close according to policy.,False,routine
+e_05319,u_0928,0,0.5329330630308666,53,medium,Request additional verification before proceeding.,False,standard
+e_05320,u_0553,0,0.6620062743153824,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05325,u_0701,0,0.6095385794160852,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05333,u_0916,0,0.7280271332306697,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05341,u_1462,1,0.2800971148978047,28,low,Monitor or auto-close according to policy.,False,routine
+e_05345,u_1229,1,0.7767338071422292,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05346,u_0813,1,0.5764371899225961,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05365,u_0129,1,0.7877947143806968,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05372,u_0916,0,0.5187916614134174,52,medium,Request additional verification before proceeding.,False,standard
+e_05373,u_0960,0,0.6146732702511745,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05388,u_0428,1,0.7699439651858034,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05394,u_1320,1,0.5580102782435595,56,medium,Request additional verification before proceeding.,False,standard
+e_05407,u_0378,0,0.4107368721048401,41,low,Monitor or auto-close according to policy.,False,routine
+e_05420,u_0049,1,0.6622643350734471,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05425,u_0632,1,0.5718984471499056,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05436,u_0245,1,0.5714353850788847,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05449,u_0487,0,0.743926991315129,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05450,u_1267,1,0.7183582056626946,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05453,u_1221,1,0.7219355669730373,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05454,u_0799,1,0.4134397423278593,41,low,Monitor or auto-close according to policy.,False,routine
+e_05460,u_0429,1,0.5842091987156198,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05472,u_0199,1,0.5484248871671525,55,medium,Request additional verification before proceeding.,False,standard
+e_05498,u_1459,0,0.5633088527195235,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05500,u_1176,1,0.6418092592190217,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05505,u_0176,1,0.39933520793591787,40,low,Monitor or auto-close according to policy.,False,routine
+e_05506,u_0840,0,0.4393773383323751,44,low,Monitor or auto-close according to policy.,False,routine
+e_05528,u_0844,0,0.6519552469542803,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05530,u_1300,1,0.8474354145217639,85,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05532,u_0964,0,0.5985406634827919,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05535,u_0813,0,0.6693911255631927,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05540,u_0501,1,0.5954400353122974,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05543,u_0024,0,0.7162212620885433,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05549,u_0427,0,0.7228397840402655,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05559,u_0434,0,0.5643337991094083,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05576,u_1222,1,0.46334987667661626,46,low,Monitor or auto-close according to policy.,False,routine
+e_05585,u_0991,0,0.5115728704528292,51,medium,Request additional verification before proceeding.,False,standard
+e_05588,u_0933,0,0.531827574835705,53,medium,Request additional verification before proceeding.,False,standard
+e_05589,u_1265,0,0.5128262249269407,51,medium,Request additional verification before proceeding.,False,standard
+e_05592,u_0799,0,0.4448883453118415,44,low,Monitor or auto-close according to policy.,False,routine
+e_05593,u_0679,1,0.7758654813475349,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05599,u_0197,1,0.43401678483929523,43,low,Monitor or auto-close according to policy.,False,routine
+e_05607,u_0813,1,0.5790642278508392,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05610,u_1367,0,0.45211089991027315,45,low,Monitor or auto-close according to policy.,False,routine
+e_05619,u_0928,1,0.6410871773385408,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05622,u_0024,1,0.8852220602294008,89,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05626,u_1222,0,0.622067690004787,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05630,u_1221,1,0.5179122788630108,52,medium,Request additional verification before proceeding.,False,standard
+e_05634,u_1448,0,0.43976023988228313,44,low,Monitor or auto-close according to policy.,False,routine
+e_05642,u_1028,0,0.522617131438827,52,medium,Request additional verification before proceeding.,False,standard
+e_05646,u_1395,0,0.890367475569142,89,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05647,u_0899,1,0.4712045543239338,47,low,Monitor or auto-close according to policy.,False,routine
+e_05652,u_1265,1,0.7276590530879854,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05656,u_1184,1,0.39025642479443406,39,low,Monitor or auto-close according to policy.,False,routine
+e_05658,u_0108,1,0.6148377944511839,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05672,u_1028,1,0.49898455394248703,50,low,Monitor or auto-close according to policy.,False,routine
+e_05673,u_0362,0,0.5586513285400435,56,medium,Request additional verification before proceeding.,False,standard
+e_05685,u_0960,1,0.7272589212023783,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05688,u_0988,0,0.4901171623563551,49,low,Monitor or auto-close according to policy.,False,routine
+e_05698,u_1267,1,0.8641097672613997,86,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05700,u_1162,1,0.7196436692783944,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05714,u_1218,1,0.6640612618892358,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05719,u_0240,0,0.4067999538909827,41,low,Monitor or auto-close according to policy.,False,routine
+e_05723,u_0967,1,0.7892162105448215,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05727,u_0765,1,0.6288604736352801,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05732,u_1108,1,0.7549201057296252,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05739,u_0495,1,0.8039968040157752,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05764,u_0127,0,0.7922914793654426,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05770,u_1442,1,0.9660518850816516,97,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05773,u_1395,1,0.6638858974820483,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05775,u_0024,1,0.586314439463563,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05782,u_1487,0,0.41791085395401234,42,low,Monitor or auto-close according to policy.,False,routine
+e_05783,u_0621,1,0.7332796710754304,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05787,u_0232,0,0.528719308950629,53,medium,Request additional verification before proceeding.,False,standard
+e_05792,u_1045,1,0.8269431797770183,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05798,u_0255,0,0.4942896135582013,49,low,Monitor or auto-close according to policy.,False,routine
+e_05815,u_0715,0,0.46326767343398334,46,low,Monitor or auto-close according to policy.,False,routine
+e_05826,u_1231,0,0.3065771940860671,31,low,Monitor or auto-close according to policy.,False,routine
+e_05828,u_0171,0,0.6681561400469616,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05830,u_0583,1,0.5308886202264816,53,medium,Request additional verification before proceeding.,False,standard
+e_05835,u_1424,1,0.665782614404085,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05855,u_0428,0,0.5670575529805097,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05860,u_0814,0,0.5458169696844856,55,medium,Request additional verification before proceeding.,False,standard
+e_05861,u_0366,0,0.3890999096748615,39,low,Monitor or auto-close according to policy.,False,routine
+e_05869,u_0364,1,0.6682104699356854,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05871,u_0364,0,0.6696971069769668,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05883,u_0758,1,0.7503306992834761,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05900,u_1274,1,0.6354981835796872,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05913,u_0267,1,0.5540692696497124,55,medium,Request additional verification before proceeding.,False,standard
+e_05914,u_0789,0,0.5813662784651182,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05921,u_1206,0,0.507701802086559,51,medium,Request additional verification before proceeding.,False,standard
+e_05924,u_0059,0,0.43044994675063103,43,low,Monitor or auto-close according to policy.,False,routine
+e_05942,u_1134,1,0.3961796969917303,40,low,Monitor or auto-close according to policy.,False,routine
+e_05947,u_0984,1,0.7052465983707304,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05958,u_1320,0,0.6750311579764567,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05964,u_0193,1,0.7343580826454389,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05966,u_0589,0,0.7111120997397161,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_05968,u_0142,0,0.4867815287439579,49,low,Monitor or auto-close according to policy.,False,routine
+e_05970,u_0193,1,0.4448559065006448,44,low,Monitor or auto-close according to policy.,False,routine
+e_05971,u_1176,0,0.5232137034467181,52,medium,Request additional verification before proceeding.,False,standard
+e_05972,u_0630,0,0.46844015053121785,47,low,Monitor or auto-close according to policy.,False,routine
+e_06001,u_0428,1,0.4215213074872492,42,low,Monitor or auto-close according to policy.,False,routine
+e_06006,u_0142,1,0.45533305530635826,46,low,Monitor or auto-close according to policy.,False,routine
+e_06007,u_0928,1,0.838934651159581,84,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06009,u_0463,1,0.792745557860966,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06011,u_0644,1,0.7246779301068654,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06019,u_1282,0,0.5224184026665412,52,medium,Request additional verification before proceeding.,False,standard
+e_06025,u_0528,0,0.4044252079652658,40,low,Monitor or auto-close according to policy.,False,routine
+e_06028,u_1267,0,0.5778541523388039,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06043,u_1438,1,0.44767124726938723,45,low,Monitor or auto-close according to policy.,False,routine
+e_06045,u_0553,1,0.7692778369247367,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06050,u_0755,1,0.6349727858843933,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06056,u_0988,1,0.3665226978026595,37,low,Monitor or auto-close according to policy.,False,routine
+e_06061,u_1076,1,0.49451054674228623,49,low,Monitor or auto-close according to policy.,False,routine
+e_06075,u_1038,1,0.6419915876772576,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06077,u_0204,0,0.7625349310713118,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06078,u_1465,1,0.5364252215812132,54,medium,Request additional verification before proceeding.,False,standard
+e_06082,u_0200,1,0.6298447077783862,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06085,u_0024,1,0.7578895873322603,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06095,u_0199,1,0.4651586658641913,47,low,Monitor or auto-close according to policy.,False,routine
+e_06097,u_0057,1,0.6862923607050071,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06099,u_0483,1,0.4384211264332951,44,low,Monitor or auto-close according to policy.,False,routine
+e_06107,u_0611,1,0.7607169184475986,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06109,u_1035,1,0.7213846654586228,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06110,u_0501,1,0.5200371285831185,52,medium,Request additional verification before proceeding.,False,standard
+e_06112,u_1385,0,0.3686436170039694,37,low,Monitor or auto-close according to policy.,False,routine
+e_06119,u_0440,0,0.6367304769436949,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06124,u_1216,1,0.778471801442248,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06132,u_0924,1,0.6704509804931663,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06136,u_0991,0,0.5686326200447195,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06143,u_0818,0,0.433616346444625,43,low,Monitor or auto-close according to policy.,False,routine
+e_06158,u_1448,1,0.4573492346522724,46,low,Monitor or auto-close according to policy.,False,routine
+e_06164,u_1177,0,0.6475818229213106,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06169,u_0969,0,0.38420292434497255,38,low,Monitor or auto-close according to policy.,False,routine
+e_06170,u_0713,1,0.7434336224440566,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06174,u_0701,0,0.5298299692374489,53,medium,Request additional verification before proceeding.,False,standard
+e_06176,u_0924,0,0.3057208277911879,31,low,Monitor or auto-close according to policy.,False,routine
+e_06179,u_0782,0,0.7648032938230794,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06183,u_0960,1,0.6325877056651947,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06185,u_0024,0,0.5350065636536493,54,medium,Request additional verification before proceeding.,False,standard
+e_06197,u_1216,1,0.6592592375372576,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06198,u_0652,1,0.6982374049223008,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06206,u_1438,1,0.7723551781025585,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06216,u_0695,1,0.8617583661024301,86,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06220,u_0553,1,0.7236119023686359,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06224,u_0553,0,0.7783487226008846,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06232,u_0060,0,0.4798348101040091,48,low,Monitor or auto-close according to policy.,False,routine
+e_06233,u_1136,1,0.7768274849895402,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06234,u_0984,1,0.5651140845670389,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06244,u_0988,0,0.5593380651890301,56,medium,Request additional verification before proceeding.,False,standard
+e_06246,u_0079,1,0.6407345999617134,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06247,u_0803,0,0.3853050224197918,39,low,Monitor or auto-close according to policy.,False,routine
+e_06253,u_1086,1,0.5737417222382932,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06264,u_0454,0,0.631281086816164,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06265,u_0142,0,0.6526382536725611,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06270,u_0904,1,0.537439486274325,54,medium,Request additional verification before proceeding.,False,standard
+e_06285,u_0428,0,0.4027492994352242,40,low,Monitor or auto-close according to policy.,False,routine
+e_06287,u_0632,1,0.883562876357023,88,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06290,u_0916,0,0.43451810983803224,43,low,Monitor or auto-close according to policy.,False,routine
+e_06297,u_0142,0,0.6920432572181521,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06300,u_0620,1,0.6494848536745577,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06302,u_0209,1,0.6253982561406721,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06312,u_0204,1,0.7544593240862011,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06322,u_0984,1,0.5676934557224085,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06323,u_1135,1,0.509172460040611,51,medium,Request additional verification before proceeding.,False,standard
+e_06340,u_0110,1,0.8020394015592403,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06347,u_0290,0,0.5287733894535476,53,medium,Request additional verification before proceeding.,False,standard
+e_06367,u_1466,0,0.47775350989599447,48,low,Monitor or auto-close according to policy.,False,routine
+e_06375,u_0775,1,0.8967279395040912,90,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06377,u_1385,0,0.4633651009135254,46,low,Monitor or auto-close according to policy.,False,routine
+e_06380,u_0428,1,0.5860512981937794,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06381,u_0424,0,0.3182664085710881,32,low,Monitor or auto-close according to policy.,False,routine
+e_06387,u_0924,1,0.4455873158100803,45,low,Monitor or auto-close according to policy.,False,routine
+e_06388,u_0430,0,0.7385905478603326,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06397,u_1222,0,0.5936640260367015,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06404,u_0416,0,0.6177668366693687,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06411,u_0536,0,0.30197277712983867,30,low,Monitor or auto-close according to policy.,False,routine
+e_06423,u_0818,0,0.3924046499264882,39,low,Monitor or auto-close according to policy.,False,routine
+e_06424,u_0199,0,0.4134999112428818,41,low,Monitor or auto-close according to policy.,False,routine
+e_06437,u_0842,0,0.7391727127783174,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06454,u_1487,0,0.6905087913657306,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06461,u_0244,0,0.6574826076618095,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06467,u_0951,1,0.4851040150729204,49,low,Monitor or auto-close according to policy.,False,routine
+e_06469,u_1184,1,0.6172271213778142,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06473,u_0901,1,0.45236199967451485,45,low,Monitor or auto-close according to policy.,False,routine
+e_06477,u_1465,1,0.5886024208035927,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06494,u_0536,1,0.626257001660795,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06496,u_0799,0,0.6308366167421765,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06504,u_0352,1,0.6490985816301286,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06535,u_0211,1,0.45806663415419446,46,low,Monitor or auto-close according to policy.,False,routine
+e_06560,u_0991,1,0.621048576597815,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06570,u_0528,1,0.79865409498504,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06575,u_1043,0,0.3184124068319712,32,low,Monitor or auto-close according to policy.,False,routine
+e_06576,u_1442,1,0.48287011292097526,48,low,Monitor or auto-close according to policy.,False,routine
+e_06584,u_1282,1,0.5793064256892722,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06587,u_1190,0,0.737891903451114,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06589,u_0364,0,0.720215347777966,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06592,u_1167,1,0.77689830997294,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06601,u_1110,1,0.6482317706501016,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06617,u_0630,1,0.7393573554379671,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06620,u_1481,0,0.51381128614832,51,medium,Request additional verification before proceeding.,False,standard
+e_06634,u_1086,1,0.7502841228841137,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06642,u_0483,1,0.5779124658508744,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06643,u_1098,0,0.6802019997665639,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06645,u_0240,0,0.4353193432579514,44,low,Monitor or auto-close according to policy.,False,routine
+e_06648,u_0378,1,0.7555577584874434,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06661,u_1218,1,0.6990278255399964,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06676,u_0536,1,0.5748261219799239,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06682,u_1020,1,0.5247239235972905,52,medium,Request additional verification before proceeding.,False,standard
+e_06684,u_1367,1,0.7343440886598713,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06685,u_1424,1,0.5082840830074045,51,medium,Request additional verification before proceeding.,False,standard
+e_06688,u_1470,1,0.49799367616413226,50,low,Monitor or auto-close according to policy.,False,routine
+e_06701,u_0129,1,0.7651774309703917,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06710,u_1442,1,0.7398997551601766,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06715,u_0129,1,0.6097611681142746,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06716,u_0232,0,0.6944091938282141,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06739,u_1190,0,0.6771271296361177,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06746,u_0901,1,0.588068524910701,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06764,u_1222,1,0.6818642351490154,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06771,u_0803,1,0.5933068459427081,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06772,u_0899,1,0.37255166107997173,37,low,Monitor or auto-close according to policy.,False,routine
+e_06787,u_0611,1,0.5318789142652304,53,medium,Request additional verification before proceeding.,False,standard
+e_06790,u_0701,1,0.8427434692336008,84,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06799,u_0533,0,0.4408212368105575,44,low,Monitor or auto-close according to policy.,False,routine
+e_06800,u_0169,1,0.7610786120458767,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06817,u_1136,1,0.789703531158584,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06823,u_1447,0,0.7507034538664323,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06826,u_0204,1,0.71171551301557,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06834,u_1045,1,0.8101956576196045,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06835,u_1216,0,0.4904902316368916,49,low,Monitor or auto-close according to policy.,False,routine
+e_06837,u_0127,1,0.690198246573666,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06850,u_0209,1,0.6341194793858048,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06857,u_1176,0,0.7146483681572129,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06862,u_0813,0,0.5532465679674025,55,medium,Request additional verification before proceeding.,False,standard
+e_06866,u_1098,1,0.7236140312471705,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06880,u_0535,0,0.6711663066557804,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06881,u_0933,1,0.7188609597370322,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06884,u_0775,0,0.6488599844609186,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06892,u_0799,1,0.6911119458836978,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06895,u_0786,0,0.4628339942419642,46,low,Monitor or auto-close according to policy.,False,routine
+e_06900,u_0355,1,0.5875966710683064,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06902,u_1401,0,0.5731897443944133,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06903,u_0960,0,0.750464884760334,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06904,u_1246,1,0.7408554855966886,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06905,u_1147,1,0.749762675437424,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06911,u_0347,1,0.4945017503049616,49,low,Monitor or auto-close according to policy.,False,routine
+e_06917,u_1465,0,0.6480273156016915,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06933,u_0755,1,0.7466277964317279,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06946,u_0969,1,0.66270526629392,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06960,u_1216,0,0.7349548921002967,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_06964,u_0830,1,0.4652616519905918,47,low,Monitor or auto-close according to policy.,False,routine
+e_06978,u_1203,1,0.559266841415567,56,medium,Request additional verification before proceeding.,False,standard
+e_06992,u_0933,1,0.7911449516231411,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07010,u_0290,0,0.6635930159404153,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07011,u_0589,1,0.5373809111551827,54,medium,Request additional verification before proceeding.,False,standard
+e_07014,u_0364,1,0.45091098465492113,45,low,Monitor or auto-close according to policy.,False,routine
+e_07029,u_0255,0,0.5733588839738201,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07035,u_1093,1,0.7778321160884217,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07041,u_0766,1,0.7623971042802099,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07055,u_0568,1,0.6834754244541307,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07057,u_1169,1,0.5739143475039125,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07061,u_1038,1,0.7667034674016266,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07062,u_1265,0,0.7304543009766635,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07068,u_0782,0,0.5198907602600714,52,medium,Request additional verification before proceeding.,False,standard
+e_07072,u_1110,0,0.4496764671062227,45,low,Monitor or auto-close according to policy.,False,routine
+e_07106,u_1206,1,0.7130020597527577,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07112,u_1162,1,0.7432485351465223,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07116,u_0108,1,0.8450643109052431,85,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07120,u_0347,0,0.4929800653504263,49,low,Monitor or auto-close according to policy.,False,routine
+e_07122,u_0260,0,0.5958031207090333,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07123,u_1438,0,0.4593931252893708,46,low,Monitor or auto-close according to policy.,False,routine
+e_07131,u_0309,0,0.6678142107586984,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07134,u_0830,1,0.6915247953266438,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07136,u_0323,1,0.8054237078989235,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07141,u_0528,1,0.7223810464106225,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07143,u_1184,0,0.5576153012436491,56,medium,Request additional verification before proceeding.,False,standard
+e_07160,u_1442,1,0.6606703223023932,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07162,u_0209,1,0.6327349555816262,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07164,u_0988,0,0.4101062393921689,41,low,Monitor or auto-close according to policy.,False,routine
+e_07169,u_1466,1,0.6992121185529198,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07172,u_0311,1,0.6416384157994446,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07173,u_0775,0,0.25924489952966295,26,low,Monitor or auto-close according to policy.,False,routine
+e_07176,u_0032,0,0.528861818274189,53,medium,Request additional verification before proceeding.,False,standard
+e_07177,u_0414,1,0.5589570394922964,56,medium,Request additional verification before proceeding.,False,standard
+e_07184,u_1130,0,0.6489279062462444,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07187,u_0169,0,0.46319782882676297,46,low,Monitor or auto-close according to policy.,False,routine
+e_07202,u_0765,1,0.6887007941727834,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07203,u_0487,0,0.3471652802846171,35,low,Monitor or auto-close according to policy.,False,routine
+e_07205,u_0763,0,0.6327919125319544,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07206,u_0244,0,0.47926912528104754,48,low,Monitor or auto-close according to policy.,False,routine
+e_07210,u_1177,1,0.8498882215175737,85,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07215,u_0238,0,0.45598924138085545,46,low,Monitor or auto-close according to policy.,False,routine
+e_07217,u_0124,0,0.7787890501400121,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07234,u_1038,0,0.6667967949462108,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07241,u_1222,0,0.5989246904895819,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07248,u_0483,0,0.4283617800014038,43,low,Monitor or auto-close according to policy.,False,routine
+e_07251,u_1020,1,0.7173595775320971,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07252,u_0417,0,0.34823000533416903,35,low,Monitor or auto-close according to policy.,False,routine
+e_07260,u_1110,1,0.5486827808818104,55,medium,Request additional verification before proceeding.,False,standard
+e_07265,u_0528,1,0.5817060297232313,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07271,u_0789,1,0.8039420221841261,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07279,u_0621,1,0.8007622505744102,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07287,u_1170,0,0.5817401932621274,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07296,u_0232,0,0.6625568511680012,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07303,u_0142,0,0.5797079098018584,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07304,u_0108,0,0.2929474153216505,29,low,Monitor or auto-close according to policy.,False,routine
+e_07308,u_1267,0,0.43279879481407746,43,low,Monitor or auto-close according to policy.,False,routine
+e_07311,u_0942,0,0.6215881031945724,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07313,u_0049,1,0.5638627534535824,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07319,u_0311,1,0.8964672824191107,90,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07331,u_1098,0,0.8989558363053767,90,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07335,u_1448,0,0.6223529897856914,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07357,u_1229,1,0.6529679473936792,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07359,u_0204,1,0.32912406953840145,33,low,Monitor or auto-close according to policy.,False,routine
+e_07365,u_1218,0,0.3240265616772084,32,low,Monitor or auto-close according to policy.,False,routine
+e_07384,u_1093,0,0.5459535692641613,55,medium,Request additional verification before proceeding.,False,standard
+e_07390,u_0825,1,0.4183867023933413,42,low,Monitor or auto-close according to policy.,False,routine
+e_07397,u_0786,1,0.6324501105692477,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07399,u_1134,1,0.3765608167410789,38,low,Monitor or auto-close according to policy.,False,routine
+e_07415,u_1246,1,0.7620424449846457,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07426,u_0060,1,0.7613647534585867,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07431,u_0171,0,0.6661183680893606,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07443,u_1424,0,0.4583102347589969,46,low,Monitor or auto-close according to policy.,False,routine
+e_07454,u_0935,1,0.601532561278082,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07463,u_0621,1,0.7783348994270226,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07464,u_0424,1,0.8902390134415065,89,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07473,u_1068,1,0.42809525332973924,43,low,Monitor or auto-close according to policy.,False,routine
+e_07476,u_0951,1,0.7638556931602968,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07499,u_1190,1,0.8471452587199866,85,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07500,u_0127,0,0.3779302500019777,38,low,Monitor or auto-close according to policy.,False,routine
+e_07505,u_1402,1,0.6376437597258485,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07515,u_1045,1,0.5861376411994607,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07529,u_1203,1,0.6777041397895954,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07532,u_0988,1,0.5115221852565499,51,medium,Request additional verification before proceeding.,False,standard
+e_07538,u_1169,1,0.7102786868027064,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07544,u_0775,0,0.6029235287785812,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07555,u_1081,1,0.5751565527045744,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07559,u_0536,0,0.4510908854273605,45,low,Monitor or auto-close according to policy.,False,routine
+e_07563,u_1276,1,0.5615582116898629,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07593,u_0968,1,0.5328651295022878,53,medium,Request additional verification before proceeding.,False,standard
+e_07605,u_1445,1,0.7392115220861454,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07614,u_1267,1,0.23383747846097844,23,low,Monitor or auto-close according to policy.,False,routine
+e_07618,u_1265,1,0.6726213519544626,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07619,u_0245,1,0.6518359387878334,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07621,u_0803,1,0.7328313061851102,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07622,u_0919,1,0.6266931540111398,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07635,u_0844,1,0.7126663784056629,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07636,u_0757,1,0.5329137369121455,53,medium,Request additional verification before proceeding.,False,standard
+e_07645,u_1108,1,0.7818805242397515,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07652,u_0597,1,0.8827416098600389,88,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07657,u_0644,1,0.5133814602296809,51,medium,Request additional verification before proceeding.,False,standard
+e_07658,u_0210,0,0.5201576432291841,52,medium,Request additional verification before proceeding.,False,standard
+e_07664,u_0199,0,0.3793332027472831,38,low,Monitor or auto-close according to policy.,False,routine
+e_07670,u_0427,0,0.45188025978475177,45,low,Monitor or auto-close according to policy.,False,routine
+e_07679,u_0713,1,0.737594260804268,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07696,u_1162,1,0.4884307172097602,49,low,Monitor or auto-close according to policy.,False,routine
+e_07701,u_0539,0,0.49570081132565996,50,low,Monitor or auto-close according to policy.,False,routine
+e_07702,u_0910,0,0.739342912031793,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07703,u_0210,1,0.4609258137723911,46,low,Monitor or auto-close according to policy.,False,routine
+e_07706,u_0129,1,0.6491956223904557,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07735,u_1249,1,0.6148842478473371,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07739,u_0536,1,0.546700393614456,55,medium,Request additional verification before proceeding.,False,standard
+e_07757,u_0924,1,0.6226857276149917,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07763,u_1276,0,0.4241442657193173,42,low,Monitor or auto-close according to policy.,False,routine
+e_07781,u_0830,0,0.7009607918791945,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07788,u_0232,0,0.45055164854401053,45,low,Monitor or auto-close according to policy.,False,routine
+e_07789,u_0351,1,0.5876287330961537,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07790,u_0614,1,0.5524216079921932,55,medium,Request additional verification before proceeding.,False,standard
+e_07792,u_0644,1,0.5194677206367202,52,medium,Request additional verification before proceeding.,False,standard
+e_07809,u_0087,0,0.540385127203699,54,medium,Request additional verification before proceeding.,False,standard
+e_07814,u_0434,0,0.5382140668479913,54,medium,Request additional verification before proceeding.,False,standard
+e_07817,u_1465,1,0.9121895611379429,91,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07818,u_1438,0,0.5074410367737702,51,medium,Request additional verification before proceeding.,False,standard
+e_07819,u_1045,0,0.5145616259643117,51,medium,Request additional verification before proceeding.,False,standard
+e_07825,u_0644,1,0.6303523165934783,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07828,u_0964,0,0.8272023464457633,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07830,u_0719,0,0.6176812732451465,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07832,u_1448,1,0.3371130376202454,34,low,Monitor or auto-close according to policy.,False,routine
+e_07834,u_1043,1,0.4980672605320331,50,low,Monitor or auto-close according to policy.,False,routine
+e_07847,u_0417,0,0.8308169507269108,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07848,u_0988,1,0.7468169445935245,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07858,u_1158,1,0.7261001404624479,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07861,u_0430,0,0.7903588785825442,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07868,u_0200,1,0.7548361344177907,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07873,u_0345,1,0.730505905903308,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07877,u_0719,0,0.6392665600816343,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07887,u_0988,1,0.6086726010150939,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07890,u_0577,1,0.8222940684460727,82,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07891,u_1448,1,0.5582781082225629,56,medium,Request additional verification before proceeding.,False,standard
+e_07906,u_0644,0,0.4962319733970058,50,low,Monitor or auto-close according to policy.,False,routine
+e_07915,u_0786,1,0.44214602595023705,44,low,Monitor or auto-close according to policy.,False,routine
+e_07921,u_1265,0,0.8071027763395918,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07930,u_1176,0,0.5299363487214126,53,medium,Request additional verification before proceeding.,False,standard
+e_07939,u_1455,1,0.8440242889421771,84,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07952,u_0310,1,0.8435197701681895,84,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07960,u_1249,0,0.6283795464082563,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07962,u_1249,1,0.4524537171740031,45,low,Monitor or auto-close according to policy.,False,routine
+e_07966,u_1116,1,0.5704393786703224,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07967,u_0362,0,0.6361235450106344,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07968,u_0307,0,0.5120064391427914,51,medium,Request additional verification before proceeding.,False,standard
+e_07971,u_0911,0,0.28263358621853235,28,low,Monitor or auto-close according to policy.,False,routine
+e_07974,u_1035,0,0.7805160166286615,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_07978,u_0169,0,0.5293943245991538,53,medium,Request additional verification before proceeding.,False,standard
+e_07991,u_0440,1,0.41437382558948255,41,low,Monitor or auto-close according to policy.,False,routine
+e_07998,u_1178,0,0.6268264427652229,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08005,u_1184,1,0.6963501699290459,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08010,u_1178,0,0.4689566092937952,47,low,Monitor or auto-close according to policy.,False,routine
+e_08015,u_1267,0,0.5843291295457094,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08019,u_0355,1,0.3636859322465109,36,low,Monitor or auto-close according to policy.,False,routine
+e_08020,u_1170,1,0.44505544224164245,45,low,Monitor or auto-close according to policy.,False,routine
+e_08021,u_0589,0,0.5120805454746105,51,medium,Request additional verification before proceeding.,False,standard
+e_08023,u_1367,1,0.552211528742048,55,medium,Request additional verification before proceeding.,False,standard
+e_08037,u_0967,1,0.6663109297805356,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08040,u_0238,0,0.5116744357170675,51,medium,Request additional verification before proceeding.,False,standard
+e_08050,u_0355,1,0.6939508408779471,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08051,u_0434,1,0.6520626315418799,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08059,u_0814,1,0.8129906041287909,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08064,u_0362,1,0.6363978201760963,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08069,u_1229,1,0.7045227489991789,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08077,u_1470,0,0.5070170848292205,51,medium,Request additional verification before proceeding.,False,standard
+e_08081,u_0763,1,0.5532439774316145,55,medium,Request additional verification before proceeding.,False,standard
+e_08090,u_0644,1,0.2815324500042753,28,low,Monitor or auto-close according to policy.,False,routine
+e_08094,u_0260,1,0.4604492774541587,46,low,Monitor or auto-close according to policy.,False,routine
+e_08104,u_1455,1,0.6898309360606386,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08105,u_0124,0,0.8807538916488391,88,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08108,u_0060,1,0.6560874855785496,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08112,u_1385,1,0.3485806093017162,35,low,Monitor or auto-close according to policy.,False,routine
+e_08113,u_0967,1,0.5961656770327733,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08124,u_0480,1,0.49157016886972704,49,low,Monitor or auto-close according to policy.,False,routine
+e_08139,u_1466,0,0.47668772077815524,48,low,Monitor or auto-close according to policy.,False,routine
+e_08140,u_1147,0,0.7491635611747541,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08143,u_0142,1,0.6074398245317298,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08152,u_0553,1,0.5730448864851286,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08153,u_0632,1,0.6626059389551356,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08167,u_0364,1,0.6797951480726865,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08169,u_0969,0,0.4376723834175962,44,low,Monitor or auto-close according to policy.,False,routine
+e_08170,u_1095,1,0.5635550855424045,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08188,u_0904,0,0.6966754674602563,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08189,u_0124,1,0.5732572450659292,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08190,u_0597,1,0.5978481090427771,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08202,u_0637,1,0.7136498377279813,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08203,u_0904,0,0.6627387538736148,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08214,u_1285,1,0.7267883310106664,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08218,u_0702,0,0.6712211872128896,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08225,u_0984,0,0.3981270694429094,40,low,Monitor or auto-close according to policy.,False,routine
+e_08228,u_0057,1,0.6483744805582582,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08231,u_0430,1,0.486393896909429,49,low,Monitor or auto-close according to policy.,False,routine
+e_08234,u_0935,1,0.6306215717619807,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08238,u_0533,1,0.6582514961909623,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08248,u_0434,1,0.6298312992831178,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08267,u_1395,1,0.37087324093335605,37,low,Monitor or auto-close according to policy.,False,routine
+e_08285,u_1216,1,0.5209887366149643,52,medium,Request additional verification before proceeding.,False,standard
+e_08287,u_0583,0,0.3822174225705488,38,low,Monitor or auto-close according to policy.,False,routine
+e_08291,u_1178,0,0.6811376086267146,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08294,u_1385,0,0.6258437145281012,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08302,u_1320,1,0.5445925029320222,54,medium,Request additional verification before proceeding.,False,standard
+e_08303,u_0211,0,0.41172222505665107,41,low,Monitor or auto-close according to policy.,False,routine
+e_08319,u_0452,1,0.6895233019245516,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08324,u_0204,1,0.5695504100546062,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08328,u_1236,0,0.5818139036363296,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08330,u_0991,1,0.725400472462752,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08339,u_0347,1,0.7418375518022501,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08349,u_0775,1,0.5723963367116046,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08351,u_0775,0,0.7067932754288264,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08371,u_0430,0,0.588327129781955,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08378,u_0916,1,0.48757828293378064,49,low,Monitor or auto-close according to policy.,False,routine
+e_08380,u_1367,1,0.823372376733434,82,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08393,u_0424,1,0.808622336424294,81,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08396,u_0452,0,0.5228702979702589,52,medium,Request additional verification before proceeding.,False,standard
+e_08400,u_1068,1,0.5938191933925162,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08403,u_0679,1,0.5749677459337762,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08404,u_0260,0,0.6892194133292181,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08405,u_1035,0,0.5333779304795748,53,medium,Request additional verification before proceeding.,False,standard
+e_08406,u_0169,0,0.5480016903147211,55,medium,Request additional verification before proceeding.,False,standard
+e_08407,u_0416,0,0.3717229108027116,37,low,Monitor or auto-close according to policy.,False,routine
+e_08408,u_0621,1,0.5369715167960247,54,medium,Request additional verification before proceeding.,False,standard
+e_08417,u_0757,1,0.5842769490033088,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08438,u_1455,1,0.6980286958040237,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08456,u_0789,0,0.5290104967662561,53,medium,Request additional verification before proceeding.,False,standard
+e_08474,u_0032,0,0.43653144548667666,44,low,Monitor or auto-close according to policy.,False,routine
+e_08497,u_1222,1,0.6067911497568973,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08498,u_0245,1,0.6479428770256153,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08508,u_0204,0,0.44427730522049746,44,low,Monitor or auto-close according to policy.,False,routine
+e_08509,u_0840,1,0.7311165818410271,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08510,u_0487,1,0.5402935506448475,54,medium,Request additional verification before proceeding.,False,standard
+e_08516,u_0209,0,0.7664321835019111,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08519,u_0695,0,0.7909804362417231,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08529,u_1178,1,0.7750434271060568,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08531,u_1395,1,0.6285998781164372,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08534,u_0597,1,0.8338614479110136,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08535,u_0059,1,0.6422634964290037,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08538,u_0933,1,0.693434214450213,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08547,u_0057,1,0.8009026144601571,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08549,u_1221,0,0.5364817526250416,54,medium,Request additional verification before proceeding.,False,standard
+e_08574,u_1442,0,0.38528770354521547,39,low,Monitor or auto-close according to policy.,False,routine
+e_08589,u_1385,1,0.4352207876254441,44,low,Monitor or auto-close according to policy.,False,routine
+e_08593,u_0440,0,0.6632268158769663,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08597,u_1167,1,0.6470486626132053,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08632,u_0910,1,0.5820844539047172,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08642,u_0347,1,0.5495034812517363,55,medium,Request additional verification before proceeding.,False,standard
+e_08643,u_1184,1,0.6222321662520254,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08650,u_1487,0,0.347151690771281,35,low,Monitor or auto-close according to policy.,False,routine
+e_08656,u_0366,0,0.5071071505727034,51,medium,Request additional verification before proceeding.,False,standard
+e_08659,u_0245,1,0.6661595277045722,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08670,u_1221,1,0.4435276465408413,44,low,Monitor or auto-close according to policy.,False,routine
+e_08671,u_1190,0,0.6303480315192515,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08679,u_0424,1,0.7460684254410276,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08685,u_1274,1,0.6243882215419332,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08687,u_1462,1,0.8804040216578135,88,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08696,u_1158,1,0.33071806586086544,33,low,Monitor or auto-close according to policy.,False,routine
+e_08698,u_0928,0,0.3274659975566332,33,low,Monitor or auto-close according to policy.,False,routine
+e_08706,u_0244,0,0.42263596031681705,42,low,Monitor or auto-close according to policy.,False,routine
+e_08714,u_0199,1,0.6038789945308323,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08717,u_0127,0,0.5505781142466598,55,medium,Request additional verification before proceeding.,False,standard
+e_08727,u_0933,1,0.6382159159549021,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08729,u_0715,1,0.6112159266578544,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08731,u_1045,1,0.8547084987066265,85,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08738,u_1401,0,0.5893897966383715,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08742,u_0840,0,0.6643478140140336,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08760,u_1045,0,0.5284357820592451,53,medium,Request additional verification before proceeding.,False,standard
+e_08775,u_0968,1,0.7518646282848407,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08786,u_1020,0,0.535857932264343,54,medium,Request additional verification before proceeding.,False,standard
+e_08791,u_0933,1,0.629169006068343,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08801,u_1075,0,0.5781381409616009,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08816,u_0969,1,0.7348767928491338,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08823,u_0533,0,0.43850934815558756,44,low,Monitor or auto-close according to policy.,False,routine
+e_08840,u_0933,1,0.5568445612346254,56,medium,Request additional verification before proceeding.,False,standard
+e_08852,u_1151,1,0.7686645450189423,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08854,u_0197,1,0.9352247760033924,94,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08863,u_0124,0,0.33253206784659084,33,low,Monitor or auto-close according to policy.,False,routine
+e_08874,u_0758,1,0.6853768207409033,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08895,u_0210,1,0.8443427191498267,84,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08897,u_0364,0,0.5679793284489256,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08907,u_1499,0,0.7062251019881787,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08911,u_1265,1,0.7917833449690833,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08915,u_0307,1,0.5491632935877094,55,medium,Request additional verification before proceeding.,False,standard
+e_08918,u_1020,0,0.5645756151943302,56,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08938,u_0632,1,0.5377731087720488,54,medium,Request additional verification before proceeding.,False,standard
+e_08941,u_1246,0,0.45772369786213296,46,low,Monitor or auto-close according to policy.,False,routine
+e_08942,u_1067,1,0.9098436355307686,91,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08954,u_1167,0,0.5650439876768483,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08955,u_0169,0,0.7034912888706252,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08961,u_1462,1,0.5742741395276993,57,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08972,u_1110,1,0.5998053618374524,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08973,u_1151,0,0.4619616668077666,46,low,Monitor or auto-close according to policy.,False,routine
+e_08979,u_1086,1,0.5806949630935249,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08981,u_1086,1,0.6562416979939639,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08986,u_0108,0,0.4820519560878652,48,low,Monitor or auto-close according to policy.,False,routine
+e_08989,u_1045,1,0.6329248726558927,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_08996,u_1110,1,0.8560288493407227,86,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09002,u_0901,0,0.5251414247939732,53,medium,Request additional verification before proceeding.,False,standard
+e_09008,u_1147,1,0.557222107841703,56,medium,Request additional verification before proceeding.,False,standard
+e_09010,u_0942,1,0.6161239389381528,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09019,u_1445,1,0.615874962861827,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09023,u_0347,1,0.5815130424656604,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09030,u_0652,1,0.6231569562626893,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09056,u_0414,1,0.6295254235015503,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09063,u_1445,0,0.6242403997778644,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09069,u_1172,0,0.7249270088187558,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09071,u_1462,1,0.8290959751626807,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09083,u_0024,0,0.3929718662165545,39,low,Monitor or auto-close according to policy.,False,routine
+e_09085,u_0568,0,0.38756052384354983,39,low,Monitor or auto-close according to policy.,False,routine
+e_09087,u_0487,0,0.8008132407275035,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09088,u_1459,0,0.4411179426174836,44,low,Monitor or auto-close according to policy.,False,routine
+e_09094,u_1221,1,0.7957913243839274,80,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09100,u_0911,1,0.702113169562687,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09102,u_1222,1,0.7137025655771445,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09113,u_0364,0,0.7171567076497568,72,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09115,u_0364,1,0.6523521995022382,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09126,u_0378,1,0.6154417450621036,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09148,u_0210,1,0.8224166461562004,82,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09151,u_1462,0,0.4932281495510616,49,low,Monitor or auto-close according to policy.,False,routine
+e_09161,u_0127,1,0.5321393976872546,53,medium,Request additional verification before proceeding.,False,standard
+e_09165,u_0960,0,0.6499226993335686,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09173,u_0032,1,0.9033022026852514,90,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09175,u_1487,1,0.6775289165559031,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09178,u_0487,0,0.6914116720015878,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09220,u_0124,1,0.47146754125705354,47,low,Monitor or auto-close according to policy.,False,routine
+e_09234,u_1218,0,0.5005390176024456,50,medium,Request additional verification before proceeding.,False,standard
+e_09238,u_0414,1,0.7570719752890378,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09257,u_1218,1,0.7341964796787033,73,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09258,u_0127,0,0.5175311648062609,52,medium,Request additional verification before proceeding.,False,standard
+e_09261,u_0589,1,0.7796292626937211,78,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09263,u_0528,1,0.932646544809194,93,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09264,u_1455,1,0.37251607073577936,37,low,Monitor or auto-close according to policy.,False,routine
+e_09279,u_0837,1,0.42968836974865304,43,low,Monitor or auto-close according to policy.,False,routine
+e_09282,u_0813,1,0.5300303610180709,53,medium,Request additional verification before proceeding.,False,standard
+e_09289,u_0454,0,0.7025993733545818,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09294,u_0904,1,0.8579927156552758,86,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09298,u_1177,0,0.617333489060858,62,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09299,u_0079,1,0.37048664065485126,37,low,Monitor or auto-close according to policy.,False,routine
+e_09309,u_1177,1,0.6818869470219349,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09316,u_0209,1,0.6613531724965973,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09330,u_0240,1,0.7047129073486367,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09333,u_1462,1,0.43805994182285785,44,low,Monitor or auto-close according to policy.,False,routine
+e_09345,u_1177,1,0.5864511506535305,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09371,u_0501,1,0.2940460069998861,29,low,Monitor or auto-close according to policy.,False,routine
+e_09377,u_1203,0,0.5504053743139944,55,medium,Request additional verification before proceeding.,False,standard
+e_09410,u_1320,1,0.5411136943082115,54,medium,Request additional verification before proceeding.,False,standard
+e_09421,u_0928,1,0.6914157455929638,69,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09425,u_0209,1,0.397194159005927,40,low,Monitor or auto-close according to policy.,False,routine
+e_09429,u_1098,0,0.6328291619712879,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09438,u_0340,1,0.7627516189406242,76,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09449,u_0837,0,0.6256266417768165,63,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09455,u_0210,0,0.8453373418901129,85,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09472,u_1320,1,0.5021202626151746,50,medium,Request additional verification before proceeding.,False,standard
+e_09476,u_0463,0,0.6453174430093119,65,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09480,u_1448,1,0.5125262169117253,51,medium,Request additional verification before proceeding.,False,standard
+e_09481,u_1076,0,0.6017068720430244,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09495,u_0378,0,0.5804126935450044,58,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09502,u_0837,1,0.5216808557269939,52,medium,Request additional verification before proceeding.,False,standard
+e_09530,u_1447,1,0.9258443576086277,93,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09538,u_0383,1,0.7699213262396571,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09546,u_0964,0,0.672979590881385,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09557,u_0968,1,0.8744135330173355,87,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09561,u_1108,0,0.7048831185428861,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09574,u_0901,0,0.507024414873882,51,medium,Request additional verification before proceeding.,False,standard
+e_09585,u_1095,0,0.7054105711435036,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09587,u_0452,0,0.5989795192821198,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09591,u_0614,0,0.677237158332353,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09593,u_0702,0,0.7075266710629667,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09599,u_1231,0,0.4810479632962841,48,low,Monitor or auto-close according to policy.,False,routine
+e_09607,u_1110,0,0.4094878639840484,41,low,Monitor or auto-close according to policy.,False,routine
+e_09612,u_1136,1,0.4997199680147745,50,low,Monitor or auto-close according to policy.,False,routine
+e_09613,u_1020,0,0.7112249559183877,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09614,u_0535,1,0.8586192060253423,86,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09616,u_0630,1,0.40954115404322644,41,low,Monitor or auto-close according to policy.,False,routine
+e_09618,u_1481,1,0.6843279601777903,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09635,u_0434,1,0.7726366006162777,77,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09637,u_0176,0,0.6120892589400808,61,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09651,u_0614,1,0.49870632166217504,50,low,Monitor or auto-close according to policy.,False,routine
+e_09665,u_0928,0,0.5548902847604728,55,medium,Request additional verification before proceeding.,False,standard
+e_09687,u_0984,0,0.6604824568608314,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09692,u_1184,1,0.49368265650412047,49,low,Monitor or auto-close according to policy.,False,routine
+e_09693,u_0414,1,0.5966934606349478,60,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09703,u_0199,1,0.661417903600018,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09708,u_1177,0,0.2872134022444332,29,low,Monitor or auto-close according to policy.,False,routine
+e_09734,u_0583,0,0.26295951306624366,26,low,Monitor or auto-close according to policy.,False,routine
+e_09737,u_0176,0,0.45011429858665497,45,low,Monitor or auto-close according to policy.,False,routine
+e_09753,u_0255,1,0.6600756703558396,66,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09768,u_0960,1,0.4179352123204459,42,low,Monitor or auto-close according to policy.,False,routine
+e_09769,u_1370,1,0.8281745548776922,83,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09771,u_0970,1,0.6660659058015559,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09792,u_1459,1,0.786889856973962,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09793,u_0789,1,0.7523656134538004,75,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09794,u_0825,1,0.7129163028654216,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09795,u_1221,0,0.6990348307921822,70,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09796,u_0597,1,0.643153831989642,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09805,u_1400,1,0.7927801863437216,79,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09810,u_0463,1,0.49858782179092354,50,low,Monitor or auto-close according to policy.,False,routine
+e_09821,u_0200,1,0.7439946605077923,74,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09825,u_0440,1,0.31981833514840424,32,low,Monitor or auto-close according to policy.,False,routine
+e_09835,u_0200,0,0.5236370363106374,52,medium,Request additional verification before proceeding.,False,standard
+e_09840,u_1087,1,0.8777616074459657,88,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09844,u_0786,1,0.29907127886859153,30,low,Monitor or auto-close according to policy.,False,routine
+e_09852,u_0429,1,0.7089821525185239,71,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09868,u_0428,0,0.6689855380441533,67,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09870,u_0323,1,0.5068862505308028,51,medium,Request additional verification before proceeding.,False,standard
+e_09876,u_0652,1,0.5873784034744775,59,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09889,u_1249,1,0.4041273763452951,40,low,Monitor or auto-close according to policy.,False,routine
+e_09894,u_0899,0,0.5111421174011449,51,medium,Request additional verification before proceeding.,False,standard
+e_09901,u_0928,0,0.6848373792454513,68,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09910,u_1130,0,0.5319587566312404,53,medium,Request additional verification before proceeding.,False,standard
+e_09914,u_1028,0,0.4733648503843387,47,low,Monitor or auto-close according to policy.,False,routine
+e_09919,u_0765,0,0.6374523715286314,64,high,Route to human review and apply the mitigation workflow.,True,urgent
+e_09950,u_1249,0,0.380217005260736,38,low,Monitor or auto-close according to policy.,False,routine
+e_09958,u_0589,0,0.5544794722773619,55,medium,Request additional verification before proceeding.,False,standard
+e_09962,u_1385,0,0.5535139649674506,55,medium,Request additional verification before proceeding.,False,standard
+e_09977,u_1499,0,0.39042236318986917,39,low,Monitor or auto-close according to policy.,False,routine
+e_09995,u_0127,0,0.49415733768188236,49,low,Monitor or auto-close according to policy.,False,routine
+e_09996,u_0383,1,0.37061009541103207,37,low,Monitor or auto-close according to policy.,False,routine

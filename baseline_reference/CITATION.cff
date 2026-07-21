@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "AEGIS Human Risk Intelligence"
+message: "If you use this baseline, please cite it as below."
+type: software
+authors:
+  - family-names: "Michael"
+    given-names: "Peter"
+year: 2026
+license: MIT
+repository-code: "https://github.com/<your-org>/aegis-human-risk-intelligence"
+keywords:
+  - human risk intelligence
+  - trustworthy AI
+  - explainable AI
+  - behavioral analytics
+  - machine learning

@@ -1,0 +1,6 @@
+random_seed: 42
+target: risk_label
+excluded_features:
+  - event_id
+  - user_id
+  - risk_score
